@@ -1,10 +1,10 @@
 
 <p align="center">
-  <img src="images/logos/servicenow.png" width="230" alt="ServiceNow"/>
+  <img src="./images/logos/servicenow.png" width="230" alt="ServiceNow"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="images/logos/azure.png" width="115" alt="Microsoft Azure"/>
+  <img src="./images/logos/azure.png" width="115" alt="Microsoft Azure"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="images/logos/wireshark.png" width="115" alt="Wireshark"/>
+  <img src="./images/logos/wireshark.png" width="115" alt="Wireshark"/>
 </p>
 
 <h1 align="center">
@@ -12,7 +12,7 @@ Network Connectivity Troubleshooting & ServiceNow Incident Management
 </h1>
 
 <h3 align="center">
-IT Support | Help Desk | Network Diagnostics | IT Service Management
+IT Support | Enterprise Networking | Incident Management | Technical Troubleshooting
 </h3>
 
 <p align="center">
@@ -20,14 +20,13 @@ IT Support | Help Desk | Network Diagnostics | IT Service Management
   <img src="https://img.shields.io/badge/Microsoft-Azure-0078D4?style=for-the-badge" alt="Azure"/>
   <img src="https://img.shields.io/badge/Wireshark-Packet_Analysis-003366?style=for-the-badge" alt="Wireshark"/>
   <img src="https://img.shields.io/badge/Windows-11-0078D4?style=for-the-badge" alt="Windows 11"/>
-  <img src="https://img.shields.io/badge/Windows-Server_2022-003366?style=for-the-badge" alt="Windows Server"/>
-  <img src="https://img.shields.io/badge/Active-Directory-0078D4?style=for-the-badge" alt="Active Directory"/>
-  <img src="https://img.shields.io/badge/PowerShell-Automation-003366?style=for-the-badge" alt="PowerShell"/>
+  <img src="https://img.shields.io/badge/Active-Directory-003366?style=for-the-badge" alt="Active Directory"/>
+  <img src="https://img.shields.io/badge/PowerShell-Automation-0078D4?style=for-the-badge" alt="PowerShell"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Project_Status-In_Progress-E67E22?style=for-the-badge" alt="Project Status"/>
-  <img src="https://img.shields.io/badge/Environment-Personal_Lab-003366?style=for-the-badge" alt="Lab Environment"/>
+  <img src="https://img.shields.io/badge/Environment-Enterprise_Simulation-003366?style=for-the-badge" alt="Environment"/>
   <img src="https://img.shields.io/badge/Support_Level-Tier_1-0078D4?style=for-the-badge" alt="Support Level"/>
 </p>
 
@@ -35,55 +34,51 @@ IT Support | Help Desk | Network Diagnostics | IT Service Management
 
 ## Project Overview
 
-This hands-on project simulates an enterprise IT support environment where employees experience common network connectivity problems. Each incident is logged in ServiceNow, investigated using Windows networking tools, resolved or escalated appropriately, and documented throughout its lifecycle.
+This hands-on project simulates an enterprise IT support environment where employees experience common network connectivity problems. Using ServiceNow, Microsoft Azure, Windows networking tools, Wireshark, and PowerShell, I will investigate, troubleshoot, resolve, and document eight realistic support incidents.
 
-The project builds upon my previous experience with Active Directory, Microsoft Azure, Microsoft Entra ID, and osTicket while introducing ServiceNow, Wireshark, and PowerShell-based network diagnostics.
+The project builds upon my previous experience with Active Directory, Microsoft Entra ID, Azure, and osTicket while introducing enterprise IT service management, packet analysis, and automated network diagnostics.
 
-To keep the project consistent with my previous identity management lab, I will continue using my fictional company, **Westeros Enterprises**, with employees inspired by Game of Thrones.
+To maintain continuity with my previous projects, I will continue using my fictional organization, **Westeros Enterprises**, with employees inspired by Game of Thrones.
 
 Even the Night's Watch needs a reliable internet connection.
 
-The goal is not simply to memorize networking commands, but to understand why problems occur, how to isolate their root causes, and how to communicate and document solutions professionally.
+The goal is to understand not only how to resolve technical problems, but also how to identify their root causes, communicate with employees, document findings, and recognize when an issue requires escalation.
 
-> **Project Status:** This lab is currently in progress. The scenarios below describe planned exercises. Actual findings, incident numbers, screenshots, and verified results will be added as each exercise is completed.
+> **Project Status:** This project is currently in progress. Planned exercises, expected outcomes, and AI-assisted documentation will be updated with actual hands-on results and verified screenshot evidence as the lab progresses.
 
 ---
 
 ## Project Objectives
 
-- Configure a ServiceNow Personal Developer Instance.
-- Create a fictional enterprise support environment.
-- Configure employees, technicians, and assignment groups.
-- Understand incident impact, urgency, and priority.
-- Demonstrate the complete IT support ticket lifecycle.
+- Configure an enterprise support environment in ServiceNow.
+- Demonstrate the complete incident management lifecycle.
 - Establish a healthy network configuration baseline.
-- Diagnose common network connectivity failures.
+- Diagnose and resolve common network connectivity problems.
 - Troubleshoot DNS, DHCP, IP addressing, and routing.
-- Investigate Active Directory connectivity problems.
-- Differentiate network failures from permission issues.
-- Troubleshoot firewall rules and TCP ports.
+- Investigate Active Directory connectivity and access permissions.
+- Differentiate network failures from authentication and authorization issues.
+- Investigate Windows Firewall and Azure Network Security Groups.
 - Analyze network traffic using Wireshark.
-- Automate basic network diagnostics using PowerShell.
-- Escalate incidents beyond Tier 1 support responsibilities.
-- Create an incident reporting dashboard.
-- Document technical findings and employee communications.
+- Automate network diagnostics using PowerShell.
+- Create reusable technical knowledge documentation.
+- Demonstrate professional communication and incident escalation.
 
 ---
 
-## Incidents at a Glance
+## At a Glance
 
 | Scenario | Reported Problem | Technical Focus | Status |
 |---|---|---|---|
-| NET-001 | No internet connection | Network adapter | Planned |
+| NET-001 | No internet connection | Network adapters and Wi-Fi | Planned |
 | NET-002 | Websites will not load | DNS resolution | Planned |
 | NET-003 | Limited network connectivity | DHCP and APIPA | Planned |
 | NET-004 | Cannot reach external networks | Default gateway and routing | Planned |
 | NET-005 | Cannot locate company domain | Active Directory and DNS | Planned |
 | NET-006 | Access denied to shared folder | SMB, NTFS and security groups | Planned |
-| NET-007 | Internal application unavailable | Firewall and TCP ports | Planned |
+| NET-007 | Internal application unavailable | Firewall, NSG and TCP ports | Planned |
 | NET-008 | Department-wide network outage | Incident prioritization and escalation | Planned |
 
-> NET-001 through NET-008 are project scenario identifiers. ServiceNow will generate its own unique incident numbers, which will be recorded during each exercise.
+NET-001 through NET-008 are project scenario identifiers. Actual ServiceNow incident numbers will be recorded during implementation.
 
 ---
 
@@ -91,18 +86,17 @@ The goal is not simply to memorize networking commands, but to understand why pr
 
 | Technology | Purpose |
 |---|---|
-| ServiceNow | Incident management and IT service management |
+| ServiceNow | Incident management, escalation and knowledge management |
 | Microsoft Azure | Cloud-based enterprise infrastructure |
 | Windows Server 2022 | Active Directory, DNS and file services |
 | Windows 11 | Employee workstation environment |
-| Hyper-V or VirtualBox | Local virtual machine troubleshooting |
-| Active Directory | User accounts, groups and domain authentication |
-| DNS | Hostname and domain name resolution |
-| DHCP | Automatic IP address configuration |
+| Hyper-V or VirtualBox | Isolated network troubleshooting |
+| Active Directory | Domain authentication and security groups |
 | Wireshark | Network packet capture and analysis |
 | PowerShell | Network diagnostics and automation |
 | Command Prompt | Windows networking commands |
-| Windows Defender Firewall | Network traffic filtering |
+| Windows Defender Firewall | Host-based traffic filtering |
+| Azure Network Security Groups | Cloud network traffic filtering |
 | Remote Desktop | Remote system administration |
 | GitHub | Technical documentation and portfolio presentation |
 
@@ -114,14 +108,14 @@ The goal is not simply to memorize networking commands, but to understand why pr
 - [Network Architecture](#network-architecture)
 - [Troubleshooting Methodology](#troubleshooting-methodology)
 - [Part 1 - ServiceNow Configuration](#part-1---servicenow-configuration)
-- [Part 2 - Network Lab Configuration](#part-2---network-lab-configuration)
+- [Part 2 - Network Infrastructure](#part-2---network-infrastructure)
 - [Part 3 - Healthy Network Baseline](#part-3---healthy-network-baseline)
 - [Part 4 - Network Troubleshooting Incidents](#part-4---network-troubleshooting-incidents)
 - [Part 5 - Wireshark Packet Analysis](#part-5---wireshark-packet-analysis)
-- [Part 6 - PowerShell Diagnostics Automation](#part-6---powershell-diagnostics-automation)
-- [Part 7 - ServiceNow Reporting](#part-7---servicenow-reporting)
-- [Part 8 - Lab Security and Cleanup](#part-8---lab-security-and-cleanup)
-- [Essential Networking Commands](#essential-networking-commands)
+- [Part 6 - PowerShell Automation](#part-6---powershell-automation)
+- [Part 7 - Knowledge Management and SLA Awareness](#part-7---knowledge-management-and-sla-awareness)
+- [Part 8 - Incident Review and Cleanup](#part-8---incident-review-and-cleanup)
+- [Networking Reference](#networking-reference)
 - [Skills Demonstrated](#skills-demonstrated)
 - [Project Completion Checklist](#project-completion-checklist)
 - [What I Learned](#what-i-learned)
@@ -134,18 +128,16 @@ The goal is not simply to memorize networking commands, but to understand why pr
 
 ## Lab Environment
 
-### Fictional Organization
+### Westeros Enterprises
 
 | Property | Configuration |
 |---|---|
-| Company | Westeros Enterprises |
-| Industry | Fictional enterprise |
+| Organization | Westeros Enterprises |
 | IT Department | Information Technology |
-| Support Team | Westeros IT Service Desk |
-| Support Level | Tier 1 |
-| Escalation Team | Westeros Network Operations |
+| Tier 1 Support | Westeros IT Service Desk |
+| Tier 2 Support | Westeros Network Operations |
 | Ticketing Platform | ServiceNow |
-| Environment | Personal development and testing lab |
+| Environment | Authorized personal development lab |
 
 ### Employee Accounts
 
@@ -159,58 +151,54 @@ The goal is not simply to memorize networking commands, but to understand why pr
 | Davos Seaworth | Information Technology | Network Administrator |
 | David Peralta | Information Technology | IT Support Technician |
 
-### Infrastructure
+### Proposed Infrastructure
 
 | System | Operating System | Purpose |
 |---|---|---|
 | DC-01 | Windows Server 2022 | Active Directory, DNS and file services |
 | CLIENT-01 | Windows 11 | Domain-joined employee workstation |
 | LOCAL-CLIENT-01 | Windows 11 | Isolated network troubleshooting |
-| APP-01 | Lab member server, if required | Internal application and firewall testing |
-| ServiceNow PDI | ServiceNow Brazil | Incident management |
+| APP-01 | Optional lab member server | Internal application testing |
+| ServiceNow PDI | Brazil release | Incident and knowledge management |
 
-The final infrastructure configuration will be documented after deployment.
+The final infrastructure configuration will be recorded after deployment.
 
-### Why Use Two Environments?
-
-Azure provides a realistic cloud-based enterprise environment for Active Directory, DNS, file sharing, and application connectivity.
-
-However, disabling a network adapter or changing an IP address on an Azure virtual machine can interrupt Remote Desktop access.
-
-A local virtual machine provides direct console access, allowing network faults to be introduced and repaired without relying on a working remote connection.
+A local virtual machine will be used for disruptive network tests to avoid accidentally losing Remote Desktop access to Azure virtual machines.
 
 ---
 
 ## Network Architecture
 
-The following diagram represents the proposed lab architecture.
+The following diagram represents the proposed enterprise lab environment.
 
 ```mermaid
 flowchart TB
     USER["Westeros Enterprises Employees"]
-    SN["ServiceNow Incident Management"]
-    TECH["Tier 1 IT Support Technician"]
-    ESC["Network Operations / Tier 2"]
+    SN["ServiceNow ITSM"]
+    TECH["Tier 1 IT Service Desk"]
+    ESC["Tier 2 Network Operations"]
 
     USER --> SN
     SN --> TECH
     TECH --> ESC
 
     subgraph AZURE["Microsoft Azure Virtual Network"]
+        NSG["Network Security Group"]
         DC["DC-01<br/>Active Directory / DNS"]
         CLIENT["CLIENT-01<br/>Windows 11"]
-        APP["APP-01<br/>Optional Test Application"]
         SHARE["Department File Shares"]
+        APP["Internal Test Application"]
 
+        NSG --- CLIENT
         CLIENT --> DC
         CLIENT --> APP
         DC --> SHARE
     end
 
-    subgraph LOCAL["Local Virtual Lab"]
-        VM["LOCAL-CLIENT-01<br/>Windows 11"]
-        VNET["Virtual Network / DHCP"]
-        VM --> VNET
+    subgraph LOCAL["Isolated Local Network"]
+        VM["LOCAL-CLIENT-01"]
+        DHCP["Virtual Network / DHCP"]
+        VM --> DHCP
     end
 
     TECH --> CLIENT
@@ -219,16 +207,16 @@ flowchart TB
     WS["Wireshark"]
     PS["PowerShell Diagnostics"]
 
-    VM -. Packet Capture .-> WS
-    CLIENT -. Diagnostics .-> PS
+    VM -. Packet Analysis .-> WS
     VM -. Diagnostics .-> PS
+    CLIENT -. Diagnostics .-> PS
 
-    classDef blue fill:#0078D4,color:#FFFFFF,stroke:#003366
     classDef navy fill:#003366,color:#FFFFFF,stroke:#0078D4
-    classDef green fill:#228B22,color:#FFFFFF,stroke:#176B17
+    classDef blue fill:#0078D4,color:#FFFFFF,stroke:#003366
+    classDef green fill:#228B22,color:#FFFFFF
 
-    class SN,TECH navy
-    class DC,CLIENT,APP,VM,VNET,SHARE blue
+    class SN,TECH,ESC navy
+    class DC,CLIENT,SHARE,APP,VM,DHCP,NSG blue
     class WS,PS green
 ```
 
@@ -236,12 +224,12 @@ flowchart TB
 
 ## Troubleshooting Methodology
 
-Each incident will follow a structured troubleshooting process rather than relying on random changes or guesswork.
+Every incident will follow a structured troubleshooting process.
 
 ```mermaid
 flowchart TD
-    A["Identify the Reported Problem"]
-    B["Determine Scope and Impact"]
+    A["Identify the Problem"]
+    B["Determine Scope and Business Impact"]
     C["Establish a Possible Cause"]
     D["Test the Possible Cause"]
     E{"Root Cause Identified?"}
@@ -253,7 +241,7 @@ flowchart TD
 
     A --> B --> C --> D --> E
     E -->|Yes| F --> G --> H
-    E -->|No - Continue Testing| C
+    E -->|Continue Investigation| C
     E -->|Beyond Support Scope| J
     H -->|Yes| I
     H -->|No| C
@@ -271,56 +259,39 @@ flowchart TD
 
 ### Network Troubleshooting Ladder
 
-| Step | Diagnostic Test | What It Determines |
+| Step | Diagnostic Test | Purpose |
 |---|---|---|
-| 1 | `Get-NetAdapter` | Whether the network adapter is enabled and connected |
-| 2 | `ipconfig /all` | IP address, subnet mask, gateway and DNS configuration |
-| 3 | `ping 127.0.0.1` | Whether the local TCP/IP stack responds |
-| 4 | Ping the default gateway | Whether the local gateway responds |
-| 5 | `ping 8.8.8.8` | Whether an external IP responds to ICMP |
-| 6 | `nslookup microsoft.com` | Whether DNS resolution works |
-| 7 | `tracert -d 8.8.8.8` | Available routing information |
-| 8 | `Test-NetConnection` | Whether a specific TCP service is reachable |
+| 1 | `Get-NetAdapter` | Check network adapter status |
+| 2 | `ipconfig /all` | Inspect IP configuration |
+| 3 | `ping 127.0.0.1` | Test the local TCP/IP stack |
+| 4 | Ping the default gateway | Test local gateway reachability |
+| 5 | `ping 8.8.8.8` | Test external ICMP reachability |
+| 6 | `nslookup microsoft.com` | Test DNS resolution |
+| 7 | `tracert -d 8.8.8.8` | Examine available routing hops |
+| 8 | `Test-NetConnection` | Test specific TCP service connectivity |
 
-A failed ping does not automatically prove that a network connection is unavailable. Some systems and firewalls block ICMP traffic. Findings must be confirmed using additional diagnostic tests.
-
-### Common Symptoms and Possible Causes
-
-| Symptom | Possible Cause |
-|---|---|
-| Network adapter disabled | Adapter configuration |
-| IP address begins with 169.254 | DHCP failure or unavailable DHCP server |
-| External IP reachable but names fail | DNS configuration or service failure |
-| Local resources work but external resources fail | Default gateway or routing issue |
-| Public websites work but domain resources fail | Incorrect internal DNS configuration |
-| Hostname resolves but TCP connection fails | Firewall, routing or unavailable service |
-| TCP connection works but access is denied | Authentication or authorization issue |
+A failed ping does not automatically indicate a network failure. Some systems block ICMP traffic, so additional diagnostic tests are necessary.
 
 ---
 
 ## Part 1 - ServiceNow Configuration
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_01-ACCESS_SERVICENOW_INSTANCE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 1"/>
+  <img src="https://img.shields.io/badge/STEP_01-PROVISION_SERVICENOW_INSTANCE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 1"/>
 </h3>
 
 ### Objective
 
-Provision a ServiceNow Personal Developer Instance to serve as the incident management platform for the lab.
+Provision a ServiceNow Personal Developer Instance for enterprise incident management.
 
 ### Implementation
 
 - Register for the ServiceNow Developer Program.
 - Request a Personal Developer Instance.
-- Confirm the instance is online.
+- Verify that the instance is online.
 - Identify the installed ServiceNow release.
-- Access the instance using administrator credentials.
 
-### Current Progress
-
-The ServiceNow Personal Developer Instance has been provisioned successfully and is running the Brazil release.
-
-### Screenshot Evidence
+**Current Status:** Personal Developer Instance provisioned successfully.
 
 <!--
 ![ServiceNow Personal Developer Instance](images/servicenow/01-servicenow-instance.png)
@@ -336,159 +307,94 @@ The ServiceNow Personal Developer Instance has been provisioned successfully and
 
 ### Objective
 
-Become familiar with the ServiceNow application and locate the modules required for incident management.
+Become familiar with the ServiceNow interface and locate the modules required for IT support.
 
 ### Planned Activities
 
-- Access the main ServiceNow interface.
-- Explore the application navigation menu.
+- Explore the main interface.
+- Locate the application navigation menu.
 - Locate Incident Management.
 - Locate Users, Groups, and Companies.
-- Identify incident lists and record forms.
+- Understand lists, records, and forms.
 
 <!--
-![ServiceNow main interface](images/servicenow/02-servicenow-interface.png)
-
-![ServiceNow application navigator](images/servicenow/03-application-navigator.png)
+![ServiceNow interface and navigation](images/servicenow/02-servicenow-navigation.png)
 -->
 
-**Screenshots:**
-
-- `02-servicenow-interface.png`
-- `03-application-navigator.png`
+**Screenshot:** `02-servicenow-navigation.png`
 
 ---
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_03-CREATE_WESTEROS_ENTERPRISES-0078D4?style=for-the-badge&labelColor=003366" alt="Step 3"/>
+  <img src="https://img.shields.io/badge/STEP_03-CONFIGURE_WESTEROS_ENTERPRISES-0078D4?style=for-the-badge&labelColor=003366" alt="Step 3"/>
 </h3>
 
 ### Objective
 
-Create a fictional organization to simulate an enterprise IT support environment.
+Create a fictional organization and employee accounts for realistic support scenarios.
 
 ### Planned Activities
 
 - Create Westeros Enterprises.
-- Configure organizational information.
-- Create departments where supported.
-- Associate employee accounts with the organization.
-
-<!--
-![Westeros Enterprises company record](images/servicenow/04-company-created.png)
--->
-
-**Screenshot:** `04-company-created.png`
-
----
-
-<h3>
-  <img src="https://img.shields.io/badge/STEP_04-CREATE_EMPLOYEE_ACCOUNTS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 4"/>
-</h3>
-
-### Objective
-
-Create fictional employees who will submit network-related support incidents.
-
-### Planned Activities
-
+- Configure departments where supported.
 - Create employee user records.
-- Assign departments and job titles.
-- Associate users with Westeros Enterprises.
-- Create an IT support technician account.
-- Create a network administrator account.
+- Associate employees with the organization.
+- Create Tier 1 and Tier 2 technician accounts.
 
 <!--
-![Employee user configuration](images/servicenow/05-employee-user-created.png)
+![Westeros Enterprises company record](images/servicenow/03-westeros-enterprises.png)
 
-![Westeros Enterprises employee list](images/servicenow/06-employee-list.png)
+![Westeros Enterprises employee accounts](images/servicenow/04-employee-accounts.png)
 -->
 
 **Screenshots:**
 
-- `05-employee-user-created.png`
-- `06-employee-list.png`
+- `03-westeros-enterprises.png`
+- `04-employee-accounts.png`
 
 ---
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_05-CONFIGURE_ASSIGNMENT_GROUPS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 5"/>
+  <img src="https://img.shields.io/badge/STEP_04-CONFIGURE_ASSIGNMENT_GROUPS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 4"/>
 </h3>
 
 ### Objective
 
-Configure support groups responsible for incident ownership and escalation.
+Establish incident ownership and escalation responsibilities.
 
-### Planned Assignment Groups
-
-| Group | Responsibility |
+| Assignment Group | Responsibility |
 |---|---|
 | Westeros IT Service Desk | Tier 1 troubleshooting and incident intake |
-| Westeros Network Operations | Advanced network troubleshooting and escalations |
+| Westeros Network Operations | Advanced network troubleshooting |
 
 ### Planned Activities
 
 - Create both assignment groups.
-- Add the appropriate support technicians.
-- Assign the required incident-management roles.
-- Use the `itil` role through group membership where appropriate.
-- Verify group membership and role assignments.
+- Assign the appropriate technicians.
+- Configure required incident management roles.
+- Verify group membership and permissions.
+- Use the `itil` role where appropriate.
 
 <!--
-![Tier 1 assignment group](images/servicenow/07-service-desk-group.png)
+![ServiceNow assignment groups](images/servicenow/05-assignment-groups.png)
 
-![Network Operations assignment group](images/servicenow/08-network-operations-group.png)
-
-![Support technician role and membership](images/servicenow/09-group-members-and-roles.png)
+![Technician group membership and roles](images/servicenow/06-group-members-and-roles.png)
 -->
 
 **Screenshots:**
 
-- `07-service-desk-group.png`
-- `08-network-operations-group.png`
-- `09-group-members-and-roles.png`
+- `05-assignment-groups.png`
+- `06-group-members-and-roles.png`
 
 ---
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_06-UNDERSTAND_INCIDENT_MANAGEMENT-0078D4?style=for-the-badge&labelColor=003366" alt="Step 6"/>
+  <img src="https://img.shields.io/badge/STEP_05-UNDERSTAND_INCIDENT_MANAGEMENT-0078D4?style=for-the-badge&labelColor=003366" alt="Step 5"/>
 </h3>
 
 ### Objective
 
-Understand the information required to create, assign, prioritize, investigate, and resolve an incident.
-
-### Incident Fields
-
-| Field | Purpose |
-|---|---|
-| Number | Unique ServiceNow-generated incident identifier |
-| Caller | Employee reporting the problem |
-| Category | General type of incident |
-| Subcategory | More specific incident classification |
-| Short Description | Brief summary of the problem |
-| Description | Detailed symptoms and circumstances |
-| Impact | Extent of the business disruption |
-| Urgency | How quickly the issue requires attention |
-| Priority | Calculated or assigned importance |
-| Assignment Group | Team responsible for the incident |
-| Assigned To | Technician responsible for investigation |
-| State | Current stage of the incident |
-| Work Notes | Internal technical documentation |
-| Additional Comments | Employee-facing communication |
-| Resolution Notes | Explanation of the final resolution |
-
-### Example Incident Priority
-
-| Priority | Example |
-|---|---|
-| P1 - Critical | Organization-wide outage affecting critical services |
-| P2 - High | Department-wide network outage |
-| P3 - Moderate | Individual employee unable to work |
-| P4 - Low | Minor connectivity issue with a workaround |
-| P5 - Planning | Nonurgent issue, where supported |
-
-Actual priority values will follow the configured ServiceNow impact and urgency matrix.
+Understand how ServiceNow manages incidents from initial reporting through resolution.
 
 ### Incident Lifecycle
 
@@ -510,134 +416,129 @@ flowchart LR
     class D,E green
 ```
 
-### Documentation Standards
+<details>
+<summary><strong>ServiceNow Incident Fields</strong></summary>
 
-**Work Notes:** Technical findings, commands executed, diagnostic results, and changes made.
+| Field | Purpose |
+|---|---|
+| Number | Unique incident identifier |
+| Caller | Employee reporting the problem |
+| Category | General incident classification |
+| Subcategory | Specific incident classification |
+| Short Description | Brief summary |
+| Description | Detailed symptoms |
+| Impact | Extent of business disruption |
+| Urgency | How quickly action is required |
+| Priority | Importance based on impact and urgency |
+| Assignment Group | Responsible support team |
+| Assigned To | Responsible technician |
+| State | Current incident stage |
+| Work Notes | Internal technical documentation |
+| Additional Comments | Employee-facing communication |
+| Resolution Notes | Final explanation of the solution |
 
-**Additional Comments:** Clear, professional updates intended for the employee.
+</details>
 
-**Resolution Notes:**
+<details>
+<summary><strong>Incident Priority Examples</strong></summary>
 
-- Symptom
-- Root cause
-- Implemented solution
-- Verification
-- Final outcome
+| Priority | Example |
+|---|---|
+| P1 - Critical | Organization-wide critical service outage |
+| P2 - High | Department-wide network outage |
+| P3 - Moderate | Individual employee unable to work |
+| P4 - Low | Minor issue with a workaround |
+| P5 - Planning | Nonurgent issue, where supported |
+
+Actual priorities will follow the configured ServiceNow impact and urgency matrix.
+
+</details>
 
 <!--
-![ServiceNow incident form](images/servicenow/10-incident-form.png)
+![ServiceNow incident management form](images/servicenow/07-incident-form.png)
 -->
 
-**Screenshot:** `10-incident-form.png`
+**Screenshot:** `07-incident-form.png`
 
 ---
 
-## Part 2 - Network Lab Configuration
+## Part 2 - Network Infrastructure
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_07-CONFIGURE_AZURE_NETWORK-0078D4?style=for-the-badge&labelColor=003366" alt="Step 7"/>
+  <img src="https://img.shields.io/badge/STEP_06-CONFIGURE_AZURE_INFRASTRUCTURE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 6"/>
 </h3>
 
 ### Objective
 
-Establish an isolated Azure virtual network for enterprise network troubleshooting.
+Establish a controlled enterprise network environment using Microsoft Azure.
 
 ### Planned Activities
 
 - Create or reuse a dedicated resource group.
-- Configure the virtual network and subnet.
-- Review network security group settings.
-- Restrict remote administration to authorized access.
-- Confirm connectivity between lab resources.
-
-<!--
-![Azure resource group](images/azure/11-resource-group.png)
-
-![Azure virtual network](images/azure/12-virtual-network.png)
--->
-
-**Screenshots:**
-
-- `11-resource-group.png`
-- `12-virtual-network.png`
-
----
-
-<h3>
-  <img src="https://img.shields.io/badge/STEP_08-CONFIGURE_ENTERPRISE_SYSTEMS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 8"/>
-</h3>
-
-### Objective
-
-Establish a Windows domain environment for enterprise connectivity, authentication, and permission troubleshooting.
-
-### Planned Activities
-
-- Deploy or reuse a Windows Server domain controller.
+- Configure an Azure virtual network and subnet.
+- Review Network Security Group rules.
+- Deploy or reuse Windows Server and Windows 11 systems.
 - Configure Active Directory and DNS.
-- Deploy a Windows 11 client.
-- Configure the client to use the approved domain DNS server.
-- Join the workstation to the domain.
-- Create a test employee account and security group.
-- Verify domain connectivity.
+- Join the employee workstation to the domain.
+- Verify connectivity between lab resources.
 
 <!--
-![Azure virtual machines](images/azure/13-virtual-machines.png)
+![Azure virtual machines and resources](images/azure/08-azure-infrastructure.png)
 
-![Active Directory and DNS configuration](images/azure/14-domain-controller-dns.png)
+![Azure virtual network and NSG](images/azure/09-virtual-network-nsg.png)
 
-![Domain-joined Windows workstation](images/azure/15-domain-joined-client.png)
+![Domain-joined workstation](images/azure/10-domain-joined-workstation.png)
 -->
 
 **Screenshots:**
 
-- `13-virtual-machines.png`
-- `14-domain-controller-dns.png`
-- `15-domain-joined-client.png`
+- `08-azure-infrastructure.png`
+- `09-virtual-network-nsg.png`
+- `10-domain-joined-workstation.png`
 
 ---
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_09-CONFIGURE_LOCAL_VIRTUAL_MACHINE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 9"/>
+  <img src="https://img.shields.io/badge/STEP_07-CONFIGURE_LOCAL_VIRTUAL_MACHINE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 7"/>
 </h3>
 
 ### Objective
 
-Create a safe environment for simulating network adapter, DHCP, and default gateway failures.
+Create an isolated workstation for safely reproducing disruptive network failures.
 
 ### Planned Activities
 
-- Confirm local virtualization support.
+- Verify local virtualization support.
 - Configure Hyper-V or VirtualBox.
 - Create a Windows 11 virtual machine.
-- Configure a working virtual network.
+- Establish a functioning virtual network.
 - Verify direct console access.
 - Create a checkpoint or snapshot where supported.
 
 <!--
-![Local Windows virtual machine](images/local-vm/16-local-virtual-machine.png)
+![Local Windows virtual machine](images/local-vm/11-local-virtual-machine.png)
 
-![Virtual network configuration](images/local-vm/17-virtual-network-configuration.png)
+![Local virtual network configuration](images/local-vm/12-local-network-configuration.png)
 -->
 
 **Screenshots:**
 
-- `16-local-virtual-machine.png`
-- `17-virtual-network-configuration.png`
+- `11-local-virtual-machine.png`
+- `12-local-network-configuration.png`
 
 ---
 
 ## Part 3 - Healthy Network Baseline
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_10-ESTABLISH_NETWORK_BASELINE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 10"/>
+  <img src="https://img.shields.io/badge/STEP_08-ESTABLISH_NETWORK_BASELINE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 8"/>
 </h3>
 
 ### Objective
 
-Document a healthy network configuration before introducing simulated connectivity failures.
+Document a working network configuration before introducing connectivity failures.
 
-### Command Prompt Diagnostics
+### Command Prompt
 
 ```cmd
 hostname
@@ -648,7 +549,7 @@ nslookup microsoft.com
 route print
 ```
 
-### PowerShell Diagnostics
+### PowerShell
 
 ```powershell
 Get-NetAdapter
@@ -659,7 +560,7 @@ Test-NetConnection microsoft.com -Port 443
 
 ### Baseline Configuration
 
-| Configuration | Observed Value |
+| Configuration | Observed Result |
 |---|---|
 | Computer Name | Pending |
 | Network Adapter | Pending |
@@ -667,34 +568,34 @@ Test-NetConnection microsoft.com -Port 443
 | Subnet Mask | Pending |
 | Default Gateway | Pending |
 | DNS Server | Pending |
-| DHCP Enabled | Pending |
+| DHCP Configuration | Pending |
 | DNS Resolution | Pending |
 | HTTPS Connectivity | Pending |
 | Domain Connectivity | Pending |
 
-Separate baseline values will be recorded for the Azure workstation and local virtual machine.
+Separate baseline configurations will be recorded for the Azure workstation and local virtual machine.
 
 <!--
-![Healthy IP configuration](images/baseline/18-healthy-ip-configuration.png)
+![Healthy IP configuration](images/baseline/13-healthy-ip-configuration.png)
 
-![Healthy connectivity and DNS tests](images/baseline/19-healthy-connectivity-tests.png)
+![Successful network connectivity tests](images/baseline/14-healthy-connectivity-tests.png)
 
-![PowerShell network baseline](images/baseline/20-powershell-network-baseline.png)
+![PowerShell network diagnostics](images/baseline/15-powershell-network-baseline.png)
 -->
 
 **Screenshots:**
 
-- `18-healthy-ip-configuration.png`
-- `19-healthy-connectivity-tests.png`
-- `20-powershell-network-baseline.png`
+- `13-healthy-ip-configuration.png`
+- `14-healthy-connectivity-tests.png`
+- `15-powershell-network-baseline.png`
 
 ---
 
 ## Part 4 - Network Troubleshooting Incidents
 
-Each scenario will be reproduced within the controlled lab environment and documented in ServiceNow.
+Each incident will include a reported problem, simulated fault, diagnostic investigation, corrective action, verification, and ServiceNow documentation.
 
-The expected root causes and resolutions described below are planned outcomes. Actual results will be recorded after testing.
+Expected root causes are planned outcomes and will be replaced with actual findings after testing.
 
 ---
 
@@ -704,13 +605,11 @@ The expected root causes and resolutions described below are planned outcomes. A
 
 | Incident Information | Details |
 |---|---|
-| Scenario | NET-001 |
-| ServiceNow Incident Number | Pending |
 | Caller | Jon Snow |
 | Department | Security |
 | Category | Network |
-| Environment | Local Windows 11 VM |
-| Assignment Group | Westeros IT Service Desk |
+| Technical Focus | Network adapter and Wi-Fi |
+| ServiceNow Number | Pending |
 | Status | Planned |
 
 <p>
@@ -719,20 +618,14 @@ The expected root causes and resolutions described below are planned outcomes. A
 
 > "I can't access any websites or online applications. Everything was working earlier."
 
-<p>
-  <img src="https://img.shields.io/badge/SIMULATED_FAULT-E67E22?style=for-the-badge" alt="Simulated Fault"/>
-</p>
+<details>
+<summary><strong>View Troubleshooting Procedure</strong></summary>
 
-Disable the network adapter inside the local virtual machine while retaining direct console access.
+### Simulated Fault
 
-<p>
-  <img src="https://img.shields.io/badge/DIAGNOSTIC_PROCEDURE-0078D4?style=for-the-badge" alt="Diagnostic Procedure"/>
-</p>
+Disable the network adapter inside the isolated local virtual machine while maintaining console access.
 
-- Determine whether one or multiple users are affected.
-- Inspect the network connection status.
-- Review IP configuration.
-- Check the network adapter state.
+### Diagnostic Investigation
 
 ```cmd
 ipconfig /all
@@ -743,70 +636,80 @@ Get-NetAdapter
 Get-NetIPConfiguration
 ```
 
-<p>
-  <img src="https://img.shields.io/badge/EXPECTED_ROOT_CAUSE-7952B3?style=for-the-badge" alt="Expected Root Cause"/>
-</p>
+- Determine whether one or multiple employees are affected.
+- Inspect the network adapter.
+- Review the workstation's IP configuration.
+- Compare the results with the healthy baseline.
 
-The network adapter is disabled, preventing the workstation from communicating with the network.
+### Expected Root Cause
 
-<p>
-  <img src="https://img.shields.io/badge/PLANNED_SOLUTION-228B22?style=for-the-badge" alt="Planned Solution"/>
-</p>
+The network adapter is disabled.
 
-Re-enable the correct network adapter using Windows settings or authorized PowerShell commands.
+### Planned Solution
+
+Re-enable the correct network adapter.
 
 ```powershell
-Get-NetAdapter
 Enable-NetAdapter -Name "Ethernet" -Confirm:$false
 ```
 
-The actual adapter name must be confirmed before executing the command.
+The actual adapter name must be confirmed before running this command.
 
-<p>
-  <img src="https://img.shields.io/badge/VERIFICATION-00897B?style=for-the-badge" alt="Verification"/>
-</p>
-
-- Confirm adapter status is Up.
-- Verify valid IP configuration.
-- Test DNS resolution.
-- Test HTTPS connectivity.
-- Confirm websites and applications are accessible.
+### Verification
 
 ```powershell
 Get-NetAdapter
 Test-NetConnection microsoft.com -Port 443
 ```
 
-<p>
-  <img src="https://img.shields.io/badge/TICKET_DOCUMENTATION-003366?style=for-the-badge" alt="Ticket Documentation"/>
-</p>
+Confirm that the workstation has a valid network configuration and can access websites.
 
-Record the initial symptoms, diagnostic findings, adapter configuration change, verification results, and employee communication in ServiceNow.
+### Wi-Fi Troubleshooting Extension
 
-### Screenshot Evidence
+Where a physical wireless adapter is available, inspect its status without disrupting the host computer.
+
+```cmd
+netsh wlan show interfaces
+netsh wlan show profiles
+```
+
+Review:
+
+- Wireless adapter status.
+- Connected wireless network.
+- Signal strength.
+- Authentication and connection status.
+- IP configuration.
+
+### Ticket Documentation
+
+Record the reported symptoms, diagnostic results, corrective action, and successful connectivity verification.
+
+</details>
 
 <!--
-![NET-001 incident created](images/net-001/21-incident-created.png)
+![NET-001 incident created](images/net-001/16-incident-created.png)
 
-![NET-001 connectivity failure](images/net-001/22-connectivity-failure.png)
+![NET-001 adapter failure diagnosed](images/net-001/17-adapter-diagnosis.png)
 
-![NET-001 disabled adapter diagnosis](images/net-001/23-disabled-adapter-diagnosis.png)
+![NET-001 connectivity restored](images/net-001/18-connectivity-restored.png)
 
-![NET-001 adapter restored](images/net-001/24-adapter-restored.png)
+![NET-001 resolved incident](images/net-001/19-incident-resolved.png)
 
-![NET-001 connectivity verified](images/net-001/25-connectivity-verified.png)
-
-![NET-001 resolved incident](images/net-001/26-incident-resolved.png)
+![Wireless adapter diagnostics](images/net-001/20-wifi-diagnostics.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `21-incident-created.png`
-- `22-connectivity-failure.png`
-- `23-disabled-adapter-diagnosis.png`
-- `24-adapter-restored.png`
-- `25-connectivity-verified.png`
-- `26-incident-resolved.png`
+- `16-incident-created.png`
+- `17-adapter-diagnosis.png`
+- `18-connectivity-restored.png`
+- `19-incident-resolved.png`
+- `20-wifi-diagnostics.png` — where applicable
+
+<!--
+[View Full Incident Documentation](incidents/NET-001-Network-Adapter.md)
+-->
 
 ---
 
@@ -816,12 +719,11 @@ Record the initial symptoms, diagnostic findings, adapter configuration change, 
 
 | Incident Information | Details |
 |---|---|
-| Scenario | NET-002 |
-| ServiceNow Incident Number | Pending |
 | Caller | Arya Stark |
 | Department | Operations |
 | Category | Network |
-| Environment | Azure Windows 11 VM |
+| Technical Focus | DNS resolution |
+| ServiceNow Number | Pending |
 | Status | Planned |
 
 <p>
@@ -830,21 +732,19 @@ Record the initial symptoms, diagnostic findings, adapter configuration change, 
 
 > "My computer says I'm connected, but none of the websites I normally use will open."
 
-<p>
-  <img src="https://img.shields.io/badge/SIMULATED_FAULT-E67E22?style=for-the-badge" alt="Simulated Fault"/>
-</p>
+<details>
+<summary><strong>View Troubleshooting Procedure</strong></summary>
 
-Configure an incorrect DNS server on the lab workstation after establishing a recovery method.
+### Simulated Fault
 
-<p>
-  <img src="https://img.shields.io/badge/DIAGNOSTIC_PROCEDURE-0078D4?style=for-the-badge" alt="Diagnostic Procedure"/>
-</p>
+Configure an unavailable DNS server on the isolated lab workstation.
+
+### Diagnostic Investigation
 
 ```cmd
 ipconfig /all
 ping 8.8.8.8
 nslookup microsoft.com
-ipconfig /displaydns
 ```
 
 ```powershell
@@ -854,25 +754,19 @@ Test-NetConnection 1.1.1.1 -Port 443
 
 Compare IP-based connectivity with hostname resolution.
 
-<p>
-  <img src="https://img.shields.io/badge/EXPECTED_ROOT_CAUSE-7952B3?style=for-the-badge" alt="Expected Root Cause"/>
-</p>
+### Expected Root Cause
 
-The workstation is configured to use an unavailable or incorrect DNS server.
+The workstation is configured to use an incorrect or unavailable DNS server.
 
-<p>
-  <img src="https://img.shields.io/badge/PLANNED_SOLUTION-228B22?style=for-the-badge" alt="Planned Solution"/>
-</p>
+### Planned Solution
 
-Restore the approved DNS configuration and clear the local DNS resolver cache.
+Restore the approved DNS configuration and clear the local DNS cache.
 
 ```cmd
 ipconfig /flushdns
 ```
 
-<p>
-  <img src="https://img.shields.io/badge/VERIFICATION-00897B?style=for-the-badge" alt="Verification"/>
-</p>
+### Verification
 
 ```cmd
 nslookup microsoft.com
@@ -882,36 +776,34 @@ nslookup microsoft.com
 Test-NetConnection microsoft.com -Port 443
 ```
 
-Confirm that DNS resolution and website access have been restored.
+Confirm successful hostname resolution and website access.
 
-<p>
-  <img src="https://img.shields.io/badge/TICKET_DOCUMENTATION-003366?style=for-the-badge" alt="Ticket Documentation"/>
-</p>
+### Ticket Documentation
 
-Document the distinction between working IP connectivity and failed DNS resolution.
+Explain why working IP connectivity does not necessarily mean DNS is functioning.
+
+</details>
 
 <!--
-![NET-002 incident created](images/net-002/27-incident-created.png)
+![NET-002 incident created](images/net-002/21-incident-created.png)
 
-![NET-002 DNS failure](images/net-002/28-dns-failure.png)
+![NET-002 DNS failure diagnosed](images/net-002/22-dns-diagnosis.png)
 
-![NET-002 DNS configuration diagnosis](images/net-002/29-dns-diagnosis.png)
+![NET-002 DNS resolution restored](images/net-002/23-dns-restored.png)
 
-![NET-002 DNS settings restored](images/net-002/30-dns-restored.png)
-
-![NET-002 successful DNS resolution](images/net-002/31-dns-verified.png)
-
-![NET-002 resolved incident](images/net-002/32-incident-resolved.png)
+![NET-002 resolved incident](images/net-002/24-incident-resolved.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `27-incident-created.png`
-- `28-dns-failure.png`
-- `29-dns-diagnosis.png`
-- `30-dns-restored.png`
-- `31-dns-verified.png`
-- `32-incident-resolved.png`
+- `21-incident-created.png`
+- `22-dns-diagnosis.png`
+- `23-dns-restored.png`
+- `24-incident-resolved.png`
+
+<!--
+[View Full Incident Documentation](incidents/NET-002-DNS.md)
+-->
 
 ---
 
@@ -921,12 +813,11 @@ Document the distinction between working IP connectivity and failed DNS resoluti
 
 | Incident Information | Details |
 |---|---|
-| Scenario | NET-003 |
-| ServiceNow Incident Number | Pending |
 | Caller | Samwell Tarly |
 | Department | Administration |
 | Category | Network |
-| Environment | Local Windows 11 VM |
+| Technical Focus | DHCP and APIPA |
+| ServiceNow Number | Pending |
 | Status | Planned |
 
 <p>
@@ -935,15 +826,14 @@ Document the distinction between working IP connectivity and failed DNS resoluti
 
 > "My computer says I have limited connectivity, and I can't access the internet."
 
-<p>
-  <img src="https://img.shields.io/badge/SIMULATED_FAULT-E67E22?style=for-the-badge" alt="Simulated Fault"/>
-</p>
+<details>
+<summary><strong>View Troubleshooting Procedure</strong></summary>
 
-Connect the local virtual machine to an isolated virtual network without an available DHCP server.
+### Simulated Fault
 
-<p>
-  <img src="https://img.shields.io/badge/DIAGNOSTIC_PROCEDURE-0078D4?style=for-the-badge" alt="Diagnostic Procedure"/>
-</p>
+Connect the local virtual machine to an isolated network without a functioning DHCP server.
+
+### Diagnostic Investigation
 
 ```cmd
 ipconfig /all
@@ -956,68 +846,58 @@ Get-NetIPConfiguration
 Get-NetAdapter
 ```
 
-Inspect the workstation for an automatically assigned 169.254.x.x IPv4 address.
+Inspect the workstation for a 169.254.x.x IPv4 address.
 
-<p>
-  <img src="https://img.shields.io/badge/EXPECTED_ROOT_CAUSE-7952B3?style=for-the-badge" alt="Expected Root Cause"/>
-</p>
+### Expected Root Cause
 
-The workstation cannot obtain an IPv4 lease from a DHCP server and assigns itself an APIPA link-local address.
+The workstation cannot obtain a DHCP lease and assigns itself an APIPA link-local address.
 
-APIPA can support limited communication with compatible devices on the same local link, but it does not normally provide routed internet connectivity.
+### Planned Solution
 
-<p>
-  <img src="https://img.shields.io/badge/PLANNED_SOLUTION-228B22?style=for-the-badge" alt="Planned Solution"/>
-</p>
-
-Reconnect the virtual machine to a network with a functioning DHCP service and renew the IP configuration.
+Reconnect the virtual machine to a functioning DHCP-enabled network.
 
 ```cmd
 ipconfig /renew
 ipconfig /all
 ```
 
-<p>
-  <img src="https://img.shields.io/badge/VERIFICATION-00897B?style=for-the-badge" alt="Verification"/>
-</p>
+### Verification
 
-- Confirm a valid DHCP-assigned IPv4 address.
-- Confirm the correct subnet mask.
-- Confirm the default gateway and DNS server.
-- Verify external connectivity.
+- Confirm a valid DHCP-assigned address.
+- Confirm the subnet mask.
+- Confirm the default gateway.
+- Confirm DNS configuration.
 
 ```powershell
 Test-NetConnection microsoft.com -Port 443
 ```
 
-<p>
-  <img src="https://img.shields.io/badge/TICKET_DOCUMENTATION-003366?style=for-the-badge" alt="Ticket Documentation"/>
-</p>
+### Ticket Documentation
 
-Record the APIPA address, DHCP failure symptoms, corrective action, and newly assigned network configuration.
+Record the DHCP failure, APIPA address, corrective action, and restored network configuration.
+
+</details>
 
 <!--
-![NET-003 incident created](images/net-003/33-incident-created.png)
+![NET-003 incident created](images/net-003/25-incident-created.png)
 
-![NET-003 APIPA address](images/net-003/34-apipa-address.png)
+![NET-003 DHCP and APIPA diagnosis](images/net-003/26-apipa-diagnosis.png)
 
-![NET-003 DHCP renewal failure](images/net-003/35-dhcp-renewal-failure.png)
+![NET-003 valid IP configuration restored](images/net-003/27-dhcp-restored.png)
 
-![NET-003 DHCP connectivity restored](images/net-003/36-dhcp-restored.png)
-
-![NET-003 valid IP configuration](images/net-003/37-valid-ip-verified.png)
-
-![NET-003 resolved incident](images/net-003/38-incident-resolved.png)
+![NET-003 resolved incident](images/net-003/28-incident-resolved.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `33-incident-created.png`
-- `34-apipa-address.png`
-- `35-dhcp-renewal-failure.png`
-- `36-dhcp-restored.png`
-- `37-valid-ip-verified.png`
-- `38-incident-resolved.png`
+- `25-incident-created.png`
+- `26-apipa-diagnosis.png`
+- `27-dhcp-restored.png`
+- `28-incident-resolved.png`
+
+<!--
+[View Full Incident Documentation](incidents/NET-003-DHCP.md)
+-->
 
 ---
 
@@ -1027,12 +907,11 @@ Record the APIPA address, DHCP failure symptoms, corrective action, and newly as
 
 | Incident Information | Details |
 |---|---|
-| Scenario | NET-004 |
-| ServiceNow Incident Number | Pending |
 | Caller | Tyrion Lannister |
 | Department | Finance |
 | Category | Network |
-| Environment | Local Windows 11 VM |
+| Technical Focus | Default gateway and routing |
+| ServiceNow Number | Pending |
 | Status | Planned |
 
 <p>
@@ -1041,15 +920,14 @@ Record the APIPA address, DHCP failure symptoms, corrective action, and newly as
 
 > "I can access some local resources, but I can't connect to anything outside our network."
 
-<p>
-  <img src="https://img.shields.io/badge/SIMULATED_FAULT-E67E22?style=for-the-badge" alt="Simulated Fault"/>
-</p>
+<details>
+<summary><strong>View Troubleshooting Procedure</strong></summary>
+
+### Simulated Fault
 
 Configure an incorrect default gateway on the isolated local virtual machine.
 
-<p>
-  <img src="https://img.shields.io/badge/DIAGNOSTIC_PROCEDURE-0078D4?style=for-the-badge" alt="Diagnostic Procedure"/>
-</p>
+### Diagnostic Investigation
 
 ```cmd
 ipconfig /all
@@ -1059,28 +937,21 @@ tracert -d 8.8.8.8
 
 ```powershell
 Get-NetRoute -DestinationPrefix "0.0.0.0/0"
-Get-NetIPConfiguration
 ```
 
-Compare the default route and gateway with the healthy baseline.
+Compare the default gateway and routing information with the healthy baseline.
 
-<p>
-  <img src="https://img.shields.io/badge/EXPECTED_ROOT_CAUSE-7952B3?style=for-the-badge" alt="Expected Root Cause"/>
-</p>
+### Expected Root Cause
 
-The workstation is attempting to send traffic outside its local subnet through an incorrect or unavailable gateway.
+The workstation is attempting to reach external networks through an incorrect gateway.
 
-<p>
-  <img src="https://img.shields.io/badge/PLANNED_SOLUTION-228B22?style=for-the-badge" alt="Planned Solution"/>
-</p>
+### Planned Solution
 
-Restore the original approved network configuration, including the correct default gateway.
+Restore the approved network configuration.
 
-If the baseline uses DHCP, restore automatic IP configuration.
+If the original configuration uses DHCP, restore automatic IP configuration.
 
-<p>
-  <img src="https://img.shields.io/badge/VERIFICATION-00897B?style=for-the-badge" alt="Verification"/>
-</p>
+### Verification
 
 ```cmd
 ipconfig /all
@@ -1091,36 +962,32 @@ route print
 Test-NetConnection microsoft.com -Port 443
 ```
 
-Confirm that the default route is correct and external services are reachable.
+### Ticket Documentation
 
-<p>
-  <img src="https://img.shields.io/badge/TICKET_DOCUMENTATION-003366?style=for-the-badge" alt="Ticket Documentation"/>
-</p>
+Record the incorrect gateway, routing evidence, restored configuration, and successful external connectivity.
 
-Document the incorrect gateway, routing evidence, restored configuration, and successful connectivity tests.
+</details>
 
 <!--
-![NET-004 incident created](images/net-004/39-incident-created.png)
+![NET-004 incident created](images/net-004/29-incident-created.png)
 
-![NET-004 incorrect gateway](images/net-004/40-incorrect-gateway.png)
+![NET-004 routing failure diagnosed](images/net-004/30-routing-diagnosis.png)
 
-![NET-004 routing diagnosis](images/net-004/41-routing-diagnosis.png)
+![NET-004 gateway restored](images/net-004/31-gateway-restored.png)
 
-![NET-004 gateway restored](images/net-004/42-gateway-restored.png)
-
-![NET-004 connectivity verified](images/net-004/43-routing-verified.png)
-
-![NET-004 resolved incident](images/net-004/44-incident-resolved.png)
+![NET-004 resolved incident](images/net-004/32-incident-resolved.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `39-incident-created.png`
-- `40-incorrect-gateway.png`
-- `41-routing-diagnosis.png`
-- `42-gateway-restored.png`
-- `43-routing-verified.png`
-- `44-incident-resolved.png`
+- `29-incident-created.png`
+- `30-routing-diagnosis.png`
+- `31-gateway-restored.png`
+- `32-incident-resolved.png`
+
+<!--
+[View Full Incident Documentation](incidents/NET-004-Default-Gateway.md)
+-->
 
 ---
 
@@ -1130,12 +997,11 @@ Document the incorrect gateway, routing evidence, restored configuration, and su
 
 | Incident Information | Details |
 |---|---|
-| Scenario | NET-005 |
-| ServiceNow Incident Number | Pending |
 | Caller | Sansa Stark |
 | Department | Human Resources |
 | Category | Network / Authentication |
-| Environment | Azure domain environment |
+| Technical Focus | Active Directory and internal DNS |
+| ServiceNow Number | Pending |
 | Status | Planned |
 
 <p>
@@ -1144,15 +1010,16 @@ Document the incorrect gateway, routing evidence, restored configuration, and su
 
 > "I can access public websites, but I can't connect to company resources."
 
-<p>
-  <img src="https://img.shields.io/badge/SIMULATED_FAULT-E67E22?style=for-the-badge" alt="Simulated Fault"/>
-</p>
+<details>
+<summary><strong>View Troubleshooting Procedure</strong></summary>
+
+### Simulated Fault
 
 Configure the domain-joined workstation to use public DNS instead of the approved internal Active Directory DNS server.
 
-<p>
-  <img src="https://img.shields.io/badge/DIAGNOSTIC_PROCEDURE-0078D4?style=for-the-badge" alt="Diagnostic Procedure"/>
-</p>
+A recovery method will be established before changing DNS settings.
+
+### Diagnostic Investigation
 
 ```cmd
 ipconfig /all
@@ -1168,17 +1035,13 @@ Test-ComputerSecureChannel -Verbose
 
 Additional DNS SRV record queries will be performed using the actual lab domain name.
 
-<p>
-  <img src="https://img.shields.io/badge/EXPECTED_ROOT_CAUSE-7952B3?style=for-the-badge" alt="Expected Root Cause"/>
-</p>
+### Expected Root Cause
 
-The workstation is using a public DNS server that cannot resolve the private Active Directory domain records required for domain controller discovery.
+The workstation cannot locate private Active Directory DNS records required for domain controller discovery.
 
-<p>
-  <img src="https://img.shields.io/badge/PLANNED_SOLUTION-228B22?style=for-the-badge" alt="Planned Solution"/>
-</p>
+### Planned Solution
 
-Restore the approved internal DNS server and refresh the DNS cache.
+Restore the approved internal DNS server.
 
 ```cmd
 ipconfig /flushdns
@@ -1186,49 +1049,45 @@ nltest /dsgetdc:%USERDNSDOMAIN%
 gpupdate /force
 ```
 
-<p>
-  <img src="https://img.shields.io/badge/VERIFICATION-00897B?style=for-the-badge" alt="Verification"/>
-</p>
-
-- Verify internal DNS resolution.
-- Confirm domain controller discovery.
-- Verify the computer's domain secure channel.
-- Confirm access to authorized domain resources.
+### Verification
 
 ```powershell
 Test-ComputerSecureChannel -Verbose
 ```
 
-A cached Windows sign-in alone will not be treated as proof of restored domain connectivity.
+- Confirm internal DNS resolution.
+- Confirm domain controller discovery.
+- Verify the domain secure channel.
+- Confirm access to authorized domain resources.
 
-<p>
-  <img src="https://img.shields.io/badge/TICKET_DOCUMENTATION-003366?style=for-the-badge" alt="Ticket Documentation"/>
-</p>
+A cached Windows sign-in alone will not be considered proof of restored domain connectivity.
 
-Record how incorrect DNS configuration affected domain discovery and access to enterprise resources.
+### Ticket Documentation
+
+Explain how DNS configuration affects Active Directory authentication and access to enterprise resources.
+
+</details>
 
 <!--
-![NET-005 incident created](images/net-005/45-incident-created.png)
+![NET-005 incident created](images/net-005/33-incident-created.png)
 
-![NET-005 domain connectivity failure](images/net-005/46-domain-connectivity-failure.png)
+![NET-005 domain DNS diagnosis](images/net-005/34-domain-dns-diagnosis.png)
 
-![NET-005 incorrect domain DNS](images/net-005/47-domain-dns-diagnosis.png)
+![NET-005 domain connectivity restored](images/net-005/35-domain-connectivity-restored.png)
 
-![NET-005 internal DNS restored](images/net-005/48-domain-dns-restored.png)
-
-![NET-005 domain connectivity verified](images/net-005/49-domain-connectivity-verified.png)
-
-![NET-005 resolved incident](images/net-005/50-incident-resolved.png)
+![NET-005 resolved incident](images/net-005/36-incident-resolved.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `45-incident-created.png`
-- `46-domain-connectivity-failure.png`
-- `47-domain-dns-diagnosis.png`
-- `48-domain-dns-restored.png`
-- `49-domain-connectivity-verified.png`
-- `50-incident-resolved.png`
+- `33-incident-created.png`
+- `34-domain-dns-diagnosis.png`
+- `35-domain-connectivity-restored.png`
+- `36-incident-resolved.png`
+
+<!--
+[View Full Incident Documentation](incidents/NET-005-Active-Directory.md)
+-->
 
 ---
 
@@ -1238,12 +1097,11 @@ Record how incorrect DNS configuration affected domain discovery and access to e
 
 | Incident Information | Details |
 |---|---|
-| Scenario | NET-006 |
-| ServiceNow Incident Number | Pending |
 | Caller | Sansa Stark |
 | Department | Human Resources |
 | Category | Network / Access Management |
-| Environment | Azure domain environment |
+| Technical Focus | SMB, NTFS and authorization |
+| ServiceNow Number | Pending |
 | Status | Planned |
 
 <p>
@@ -1252,17 +1110,14 @@ Record how incorrect DNS configuration affected domain discovery and access to e
 
 > "I can connect to the company network, but I receive an Access Denied message when opening the HR shared folder."
 
-<p>
-  <img src="https://img.shields.io/badge/SIMULATED_FAULT-E67E22?style=for-the-badge" alt="Simulated Fault"/>
-</p>
+<details>
+<summary><strong>View Troubleshooting Procedure</strong></summary>
 
-Remove the test employee from the authorized HR security group that grants access to the lab file share.
+### Simulated Fault
 
-Refresh the employee's sign-in session before testing.
+Remove the test employee from the authorized HR security group and refresh the employee's sign-in session.
 
-<p>
-  <img src="https://img.shields.io/badge/DIAGNOSTIC_PROCEDURE-0078D4?style=for-the-badge" alt="Diagnostic Procedure"/>
-</p>
+### Diagnostic Investigation
 
 ```cmd
 whoami
@@ -1277,69 +1132,59 @@ Test-NetConnection DC-01 -Port 445
 Review:
 
 - Server name resolution.
-- SMB port connectivity.
-- Active Directory security group membership.
+- SMB connectivity.
+- Active Directory group membership.
 - Share permissions.
 - NTFS permissions.
-- Effective user access.
+- Effective access.
 
-<p>
-  <img src="https://img.shields.io/badge/EXPECTED_ROOT_CAUSE-7952B3?style=for-the-badge" alt="Expected Root Cause"/>
-</p>
+### Expected Root Cause
 
-Network connectivity is functioning, but the employee lacks the required authorization to access the shared folder.
+Network connectivity is functioning, but the employee lacks the required authorization.
 
-<p>
-  <img src="https://img.shields.io/badge/PLANNED_SOLUTION-228B22?style=for-the-badge" alt="Planned Solution"/>
-</p>
+### Planned Solution
 
-Confirm that the employee is authorized to access the HR folder.
-
-Restore the appropriate security group membership without granting unnecessary permissions.
+Confirm that access is authorized and restore the appropriate security group membership.
 
 Have the employee sign out and sign back in to refresh the security token.
 
-<p>
-  <img src="https://img.shields.io/badge/VERIFICATION-00897B?style=for-the-badge" alt="Verification"/>
-</p>
+### Verification
 
 ```cmd
 whoami /groups
 ```
 
-- Confirm the authorized HR group is present.
-- Confirm the employee can open the HR folder.
-- Confirm access matches the intended permission level.
+- Confirm authorized group membership.
+- Verify access to the HR folder.
+- Verify the intended permission level.
 - Confirm unauthorized users remain restricted.
 
-<p>
-  <img src="https://img.shields.io/badge/TICKET_DOCUMENTATION-003366?style=for-the-badge" alt="Ticket Documentation"/>
-</p>
+### Ticket Documentation
 
-Document why the incident was an authorization problem rather than a network connectivity failure.
+Explain the difference between network connectivity, authentication, and authorization.
+
+</details>
 
 <!--
-![NET-006 incident created](images/net-006/51-incident-created.png)
+![NET-006 incident created](images/net-006/37-incident-created.png)
 
-![NET-006 access denied](images/net-006/52-access-denied.png)
+![NET-006 network and permission diagnosis](images/net-006/38-permission-diagnosis.png)
 
-![NET-006 network and permission diagnosis](images/net-006/53-permission-diagnosis.png)
+![NET-006 authorized folder access restored](images/net-006/39-folder-access-restored.png)
 
-![NET-006 authorized group membership restored](images/net-006/54-group-membership-restored.png)
-
-![NET-006 shared folder access verified](images/net-006/55-folder-access-verified.png)
-
-![NET-006 resolved incident](images/net-006/56-incident-resolved.png)
+![NET-006 resolved incident](images/net-006/40-incident-resolved.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `51-incident-created.png`
-- `52-access-denied.png`
-- `53-permission-diagnosis.png`
-- `54-group-membership-restored.png`
-- `55-folder-access-verified.png`
-- `56-incident-resolved.png`
+- `37-incident-created.png`
+- `38-permission-diagnosis.png`
+- `39-folder-access-restored.png`
+- `40-incident-resolved.png`
+
+<!--
+[View Full Incident Documentation](incidents/NET-006-Shared-Folder.md)
+-->
 
 ---
 
@@ -1349,12 +1194,11 @@ Document why the incident was an authorization problem rather than a network con
 
 | Incident Information | Details |
 |---|---|
-| Scenario | NET-007 |
-| ServiceNow Incident Number | Pending |
 | Caller | Jon Snow |
 | Department | Security |
 | Category | Network / Application |
-| Environment | Isolated lab application service |
+| Technical Focus | Firewall, NSG and TCP ports |
+| ServiceNow Number | Pending |
 | Status | Planned |
 
 <p>
@@ -1363,17 +1207,16 @@ Document why the incident was an authorization problem rather than a network con
 
 > "The company network is working, but the internal web application won't load."
 
-<p>
-  <img src="https://img.shields.io/badge/SIMULATED_FAULT-E67E22?style=for-the-badge" alt="Simulated Fault"/>
-</p>
+<details>
+<summary><strong>View Troubleshooting Procedure</strong></summary>
+
+### Simulated Fault
 
 Establish a working internal test application on TCP port 8080.
 
-Create a narrowly scoped lab firewall rule that blocks access to that specific service.
+Create a narrowly scoped lab firewall rule that blocks access to the test service.
 
-<p>
-  <img src="https://img.shields.io/badge/DIAGNOSTIC_PROCEDURE-0078D4?style=for-the-badge" alt="Diagnostic Procedure"/>
-</p>
+### Diagnostic Investigation
 
 Example client-side tests:
 
@@ -1390,25 +1233,25 @@ Get-NetTCPConnection -LocalPort 8080 -State Listen
 Get-NetFirewallRule -Enabled True -Direction Inbound -Action Block
 ```
 
-Determine whether the application is running, the hostname resolves, and the relevant TCP port is reachable.
+### Azure Network Security Group Investigation
 
-<p>
-  <img src="https://img.shields.io/badge/EXPECTED_ROOT_CAUSE-7952B3?style=for-the-badge" alt="Expected Root Cause"/>
-</p>
+- Review applicable inbound and outbound rules.
+- Inspect source and destination addresses.
+- Review protocol and destination port.
+- Review rule priority.
+- Inspect effective security rules where available.
 
-A specific firewall rule is blocking network traffic to the internal application.
+### Expected Root Cause
 
-<p>
-  <img src="https://img.shields.io/badge/PLANNED_SOLUTION-228B22?style=for-the-badge" alt="Planned Solution"/>
-</p>
+A specific firewall rule is blocking access to the internal application.
 
-Remove or disable only the intentionally created lab blocking rule after confirming the appropriate authorization.
+### Planned Solution
 
-Do not disable Windows Defender Firewall or expose the application publicly.
+Remove or disable only the intentionally created blocking rule.
 
-<p>
-  <img src="https://img.shields.io/badge/VERIFICATION-00897B?style=for-the-badge" alt="Verification"/>
-</p>
+Do not disable the entire firewall or expose the application publicly.
+
+### Verification
 
 ```powershell
 Test-NetConnection APP-01 -Port 8080
@@ -1420,36 +1263,37 @@ Expected result:
 TcpTestSucceeded : True
 ```
 
-Confirm the internal application loads and the firewall remains enabled.
+Confirm that the application loads and the firewall remains enabled.
 
-<p>
-  <img src="https://img.shields.io/badge/TICKET_DOCUMENTATION-003366?style=for-the-badge" alt="Ticket Documentation"/>
-</p>
+### Ticket Documentation
 
-Record the failed port test, service status, identified firewall rule, authorized remediation, and successful application access.
+Record the failed port test, firewall investigation, authorized correction, and successful application access.
+
+</details>
 
 <!--
-![NET-007 incident created](images/net-007/57-incident-created.png)
+![NET-007 incident created](images/net-007/41-incident-created.png)
 
-![NET-007 application unavailable](images/net-007/58-application-unavailable.png)
+![NET-007 TCP and firewall diagnosis](images/net-007/42-firewall-diagnosis.png)
 
-![NET-007 TCP port and firewall diagnosis](images/net-007/59-firewall-diagnosis.png)
+![NET-007 Azure NSG investigation](images/net-007/43-nsg-investigation.png)
 
-![NET-007 firewall rule corrected](images/net-007/60-firewall-rule-corrected.png)
+![NET-007 application connectivity restored](images/net-007/44-application-restored.png)
 
-![NET-007 application connectivity verified](images/net-007/61-application-verified.png)
-
-![NET-007 resolved incident](images/net-007/62-incident-resolved.png)
+![NET-007 resolved incident](images/net-007/45-incident-resolved.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `57-incident-created.png`
-- `58-application-unavailable.png`
-- `59-firewall-diagnosis.png`
-- `60-firewall-rule-corrected.png`
-- `61-application-verified.png`
-- `62-incident-resolved.png`
+- `41-incident-created.png`
+- `42-firewall-diagnosis.png`
+- `43-nsg-investigation.png`
+- `44-application-restored.png`
+- `45-incident-resolved.png`
+
+<!--
+[View Full Incident Documentation](incidents/NET-007-Firewall.md)
+-->
 
 ---
 
@@ -1459,200 +1303,131 @@ Record the failed port test, service status, identified firewall rule, authorize
 
 | Incident Information | Details |
 |---|---|
-| Scenario | NET-008 |
-| ServiceNow Incident Number | Pending |
 | Caller | Tyrion Lannister |
 | Department | Finance |
 | Category | Network |
-| Environment | Simulated departmental outage |
+| Technical Focus | Business impact and escalation |
 | Initial Assignment | Westeros IT Service Desk |
 | Escalation Group | Westeros Network Operations |
+| ServiceNow Number | Pending |
 | Status | Planned |
 
 <p>
   <img src="https://img.shields.io/badge/REPORTED_PROBLEM-D32F2F?style=for-the-badge" alt="Reported Problem"/>
 </p>
 
-> "Several employees in the Finance department have lost access to network resources and cannot complete their work."
+> "Several employees in Finance have lost access to network resources and cannot complete their work."
 
-<p>
-  <img src="https://img.shields.io/badge/SIMULATED_FAULT-E67E22?style=for-the-badge" alt="Simulated Fault"/>
-</p>
+<details>
+<summary><strong>View Investigation and Escalation Procedure</strong></summary>
+
+### Simulated Fault
 
 Simulate a shared network service interruption affecting multiple fictional employees.
 
-Where only one test workstation is available, the additional employee reports will be explicitly identified as simulated.
+Additional employee reports will be identified as simulated if only one test workstation is available.
 
-<p>
-  <img src="https://img.shields.io/badge/DIAGNOSTIC_PROCEDURE-0078D4?style=for-the-badge" alt="Diagnostic Procedure"/>
-</p>
+### Diagnostic Investigation
 
-- Identify the number of affected employees.
-- Determine whether the issue is department-wide.
-- Establish business impact and urgency.
+- Determine the number of affected employees.
+- Establish the scope of the outage.
+- Determine business impact and urgency.
 - Compare affected and unaffected resources.
-- Review available network configuration.
 - Perform authorized connectivity tests.
-- Check for related incidents.
-- Determine whether remediation exceeds Tier 1 authority.
+- Review related incidents.
+- Determine whether the issue exceeds Tier 1 responsibilities.
 
-<p>
-  <img src="https://img.shields.io/badge/EXPECTED_FINDINGS-7952B3?style=for-the-badge" alt="Expected Findings"/>
-</p>
+### Escalation Procedure
 
-The reported symptoms suggest a shared infrastructure problem rather than an isolated workstation issue.
-
-The root cause will remain unconfirmed until supported by diagnostic evidence.
-
-<p>
-  <img src="https://img.shields.io/badge/ESCALATION_PROCEDURE-7952B3?style=for-the-badge" alt="Escalation Procedure"/>
-</p>
-
-- Set impact and urgency according to the simulated business disruption.
-- Document the resulting incident priority.
-- Record all diagnostic findings.
+- Configure impact and urgency.
+- Review the resulting priority.
+- Document diagnostic findings.
 - Notify affected employees.
-- Reassign the incident to Westeros Network Operations.
+- Reassign the incident to Network Operations.
 - Provide a clear technical handoff.
-- Avoid unauthorized infrastructure changes.
-
-### Example Escalation Notes
-
-> Multiple Finance employees have reported loss of access to network resources. Initial Tier 1 diagnostics have been performed and documented. The issue appears to involve a shared network service and requires further investigation by Network Operations. Escalating with available findings and business impact information.
 
 ### Example Employee Communication
 
-> Hi Tyrion, we have identified that this issue may be affecting multiple employees in your department. Our Network Operations team will investigate further. I will provide an update as soon as additional information becomes available.
+> Hi Tyrion, we have identified that this issue may be affecting multiple employees in Finance. Our Network Operations team will investigate further. I will provide an update as soon as additional information becomes available.
 
-<p>
-  <img src="https://img.shields.io/badge/VERIFICATION-00897B?style=for-the-badge" alt="Verification"/>
-</p>
+### Verification
 
-Verify that:
+Confirm that:
 
-- The incident is assigned to the correct escalation group.
-- Impact, urgency, and priority are documented.
-- Diagnostic findings are available in the work notes.
-- The employee has received an appropriate update.
-- Incident ownership has been transferred successfully.
+- The correct escalation group owns the incident.
+- Business impact and priority are documented.
+- Technical findings are available in the work notes.
+- Employee communication has been recorded.
+- Incident ownership has been transferred.
 
-If a Tier 2 resolution is simulated, document it separately and verify service restoration before resolving the incident.
+A simulated Tier 2 resolution will be documented separately if performed.
 
-<p>
-  <img src="https://img.shields.io/badge/TICKET_DOCUMENTATION-003366?style=for-the-badge" alt="Ticket Documentation"/>
-</p>
-
-Document the escalation process without claiming that Tier 1 independently resolved the infrastructure failure.
+</details>
 
 <!--
-![NET-008 incident created](images/net-008/63-incident-created.png)
+![NET-008 incident priority and business impact](images/net-008/46-incident-priority.png)
 
-![NET-008 impact urgency and priority](images/net-008/64-incident-priority.png)
+![NET-008 technical investigation notes](images/net-008/47-technical-work-notes.png)
 
-![NET-008 technical investigation notes](images/net-008/65-technical-work-notes.png)
+![NET-008 employee communication](images/net-008/48-employee-communication.png)
 
-![NET-008 employee communication](images/net-008/66-employee-communication.png)
-
-![NET-008 escalation to Network Operations](images/net-008/67-network-operations-escalation.png)
-
-![NET-008 escalation verified](images/net-008/68-escalation-verified.png)
+![NET-008 escalation to Network Operations](images/net-008/49-network-operations-escalation.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `63-incident-created.png`
-- `64-incident-priority.png`
-- `65-technical-work-notes.png`
-- `66-employee-communication.png`
-- `67-network-operations-escalation.png`
-- `68-escalation-verified.png`
+- `46-incident-priority.png`
+- `47-technical-work-notes.png`
+- `48-employee-communication.png`
+- `49-network-operations-escalation.png`
+
+<!--
+[View Full Incident Documentation](incidents/NET-008-Escalation.md)
+-->
 
 ---
 
 ## Part 5 - Wireshark Packet Analysis
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_11-CONFIGURE_WIRESHARK-0078D4?style=for-the-badge&labelColor=003366" alt="Step 11"/>
+  <img src="https://img.shields.io/badge/STEP_09-NETWORK_PACKET_ANALYSIS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 9"/>
 </h3>
 
 ### Objective
 
-Install Wireshark and understand how network traffic can be captured and analyzed.
+Use Wireshark to understand how network devices communicate and how packet analysis supports troubleshooting.
 
-### Planned Activities
+| Exercise | Display Filter | Purpose |
+|---|---|---|
+| ICMP | `icmp` | Observe echo requests and replies |
+| DNS | `dns` | Observe hostname queries and responses |
+| DHCP | `dhcp` | Observe IP address assignment |
+| TCP | `tcp.port == 443` | Observe TCP connection establishment |
 
-- Install Wireshark from its official website.
-- Install the required packet capture components.
-- Identify the correct lab network interface.
-- Start and stop a packet capture.
-- Understand source and destination addresses.
-- Understand protocols and display filters.
+<details>
+<summary><strong>ICMP and DNS Analysis</strong></summary>
 
-<!--
-![Wireshark interface](images/wireshark/69-wireshark-interface.png)
--->
-
-**Screenshot:** `69-wireshark-interface.png`
-
----
-
-<h3>
-  <img src="https://img.shields.io/badge/STEP_12-ANALYZE_ICMP_TRAFFIC-0078D4?style=for-the-badge&labelColor=003366" alt="Step 12"/>
-</h3>
-
-### Objective
-
-Understand how ICMP echo requests and replies are used to test network reachability.
-
-### Diagnostic Command
+### ICMP
 
 ```cmd
 ping 8.8.8.8
 ```
 
-### Wireshark Display Filter
-
-```text
-icmp
-```
-
-### Expected Observations
+Observe:
 
 - ICMP Echo Request.
 - ICMP Echo Reply, if permitted.
-- Source and destination IP addresses.
+- Source and destination addresses.
 - Request and response timing.
 
-<!--
-![Wireshark ICMP packet capture](images/wireshark/70-icmp-packet-capture.png)
--->
-
-**Screenshot:** `70-icmp-packet-capture.png`
-
----
-
-<h3>
-  <img src="https://img.shields.io/badge/STEP_13-ANALYZE_DNS_TRAFFIC-0078D4?style=for-the-badge&labelColor=003366" alt="Step 13"/>
-</h3>
-
-### Objective
-
-Observe how a workstation requests an IP address associated with a hostname.
-
-### Diagnostic Commands
+### DNS
 
 ```cmd
 ipconfig /flushdns
 nslookup microsoft.com
 ```
 
-### Wireshark Display Filter
-
-```text
-dns
-```
-
-### Expected Observations
+Observe:
 
 - DNS query.
 - DNS response.
@@ -1660,38 +1435,10 @@ dns
 - Returned DNS records.
 - DNS server address.
 
-<!--
-![Wireshark DNS query and response](images/wireshark/71-dns-packet-capture.png)
--->
+</details>
 
-**Screenshot:** `71-dns-packet-capture.png`
-
----
-
-<h3>
-  <img src="https://img.shields.io/badge/STEP_14-ANALYZE_DHCP_TRAFFIC-0078D4?style=for-the-badge&labelColor=003366" alt="Step 14"/>
-</h3>
-
-### Objective
-
-Observe how a workstation obtains its network configuration from a DHCP server.
-
-### Diagnostic Commands
-
-Run only inside the local virtual machine with console access.
-
-```cmd
-ipconfig /release
-ipconfig /renew
-```
-
-### Wireshark Display Filter
-
-```text
-dhcp
-```
-
-### DHCP DORA Process
+<details>
+<summary><strong>DHCP DORA Process</strong></summary>
 
 ```mermaid
 sequenceDiagram
@@ -1711,37 +1458,19 @@ sequenceDiagram
 | Request | Client requests the offered configuration |
 | Acknowledge | Server confirms the lease |
 
+Commands will only be executed inside the local virtual machine.
+
+```cmd
+ipconfig /release
+ipconfig /renew
+```
+
 A complete DORA exchange will be captured where possible. Lease renewal may produce a shorter exchange.
 
-<!--
-![Wireshark DHCP packet capture](images/wireshark/72-dhcp-packet-capture.png)
--->
+</details>
 
-**Screenshot:** `72-dhcp-packet-capture.png`
-
----
-
-<h3>
-  <img src="https://img.shields.io/badge/STEP_15-ANALYZE_TCP_HANDSHAKE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 15"/>
-</h3>
-
-### Objective
-
-Understand how TCP establishes a connection between a client and server.
-
-### Diagnostic Command
-
-```powershell
-Test-NetConnection microsoft.com -Port 443
-```
-
-### Wireshark Display Filter
-
-```text
-tcp.port == 443
-```
-
-### TCP Three-Way Handshake
+<details>
+<summary><strong>TCP Three-Way Handshake</strong></summary>
 
 ```mermaid
 sequenceDiagram
@@ -1753,7 +1482,11 @@ sequenceDiagram
     C->>S: ACK
 ```
 
-### Expected Observations
+```powershell
+Test-NetConnection microsoft.com -Port 443
+```
+
+Observe:
 
 - SYN packet.
 - SYN-ACK packet.
@@ -1761,29 +1494,40 @@ sequenceDiagram
 - Source and destination ports.
 - Established TCP connection.
 
+</details>
+
 <!--
-![Wireshark TCP three-way handshake](images/wireshark/73-tcp-handshake.png)
+![Wireshark ICMP packet capture](images/wireshark/50-icmp-packet-capture.png)
+
+![Wireshark DNS query and response](images/wireshark/51-dns-packet-capture.png)
+
+![Wireshark DHCP packet capture](images/wireshark/52-dhcp-packet-capture.png)
+
+![Wireshark TCP handshake](images/wireshark/53-tcp-handshake.png)
 -->
 
-**Screenshot:** `73-tcp-handshake.png`
+**Screenshot Evidence:**
+
+- `50-icmp-packet-capture.png`
+- `51-dns-packet-capture.png`
+- `52-dhcp-packet-capture.png`
+- `53-tcp-handshake.png`
 
 ---
 
-## Part 6 - PowerShell Diagnostics Automation
+## Part 6 - PowerShell Automation
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_16-CREATE_NETWORK_DIAGNOSTICS_SCRIPT-0078D4?style=for-the-badge&labelColor=003366" alt="Step 16"/>
+  <img src="https://img.shields.io/badge/STEP_10-AUTOMATE_NETWORK_DIAGNOSTICS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 10"/>
 </h3>
 
 ### Objective
 
-Develop a reusable PowerShell script that collects network diagnostic information and generates a report for troubleshooting and ticket documentation.
+Develop and validate a reusable PowerShell script that collects network diagnostic information for technical investigations.
 
 ### Planned Script
 
 `Network-Diagnostics.ps1`
-
-The script will be stored in the `scripts` directory after development and testing.
 
 ### Planned Functionality
 
@@ -1791,135 +1535,121 @@ The script will be stored in the `scripts` directory after development and testi
 - Identify the computer name.
 - Collect network adapter information.
 - Collect IP configuration.
-- Identify DNS server addresses.
+- Identify DNS servers.
 - Review default routes.
 - Test DNS resolution.
-- Test TCP port connectivity.
+- Test TCP connectivity.
 - Record diagnostic errors.
 - Export results to a text report.
 
-### Safety Considerations
+The script will be read-only and will not modify network settings, disable adapters, change firewall rules, or collect credentials.
 
-The script will be diagnostic only.
+### Validation
 
-It will not:
-
-- Modify network settings.
-- Disable network adapters.
-- Change firewall rules.
-- Modify DNS configuration.
-- Reset passwords.
-- Collect authentication credentials.
-
-The initial script may be developed with AI assistance. I will review, execute, test, and explain its functionality before describing it as a completed automation exercise.
-
-<!--
-![PowerShell network diagnostics script](images/powershell/74-network-diagnostics-script.png)
--->
-
-**Screenshot:** `74-network-diagnostics-script.png`
-
----
-
-<h3>
-  <img src="https://img.shields.io/badge/STEP_17-TEST_AND_VALIDATE_AUTOMATION-0078D4?style=for-the-badge&labelColor=003366" alt="Step 17"/>
-</h3>
-
-### Objective
-
-Validate the diagnostic script against both healthy and faulty network configurations.
-
-### Planned Tests
-
-| Test | Expected Outcome | Actual Result |
+| Test Scenario | Expected Result | Actual Result |
 |---|---|---|
-| Healthy network | Successful diagnostic checks | Pending |
+| Healthy network | Successful connectivity checks | Pending |
 | Disabled adapter | Adapter failure identified | Pending |
 | Incorrect DNS | DNS resolution failure identified | Pending |
 | Unreachable TCP service | Failed port connectivity identified | Pending |
 | Report generation | Diagnostic report created | Pending |
 
-<!--
-![PowerShell diagnostic script execution](images/powershell/75-script-execution.png)
+The initial script may be developed with AI assistance. I will review, execute, test, and explain its functionality before describing the automation exercise as completed.
 
-![Generated network diagnostics report](images/powershell/76-diagnostics-report.png)
+<!--
+![PowerShell network diagnostics script](images/powershell/54-network-diagnostics-script.png)
+
+![Generated network diagnostics report](images/powershell/55-diagnostics-report.png)
 -->
 
-**Screenshots:**
+**Screenshot Evidence:**
 
-- `75-script-execution.png`
-- `76-diagnostics-report.png`
+- `54-network-diagnostics-script.png`
+- `55-diagnostics-report.png`
+
+<!--
+[View PowerShell Script](scripts/Network-Diagnostics.ps1)
+-->
 
 ---
 
-## Part 7 - ServiceNow Reporting
+## Part 7 - Knowledge Management and SLA Awareness
 
 <h3>
-  <img src="https://img.shields.io/badge/STEP_18-CREATE_INCIDENT_REPORTS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 18"/>
+  <img src="https://img.shields.io/badge/STEP_11-CREATE_KNOWLEDGE_ARTICLE-0078D4?style=for-the-badge&labelColor=003366" alt="Step 11"/>
 </h3>
 
 ### Objective
 
-Use ServiceNow reporting capabilities to visualize and review incident management activity.
+Convert a resolved technical incident into reusable documentation that other support technicians can follow.
 
-### Planned Reports
+### Planned Knowledge Article
 
-| Report | Purpose |
+**Troubleshooting DNS Resolution Failures on Windows Workstations**
+
+The article will include:
+
+- Common symptoms.
+- Possible causes.
+- Diagnostic commands.
+- Step-by-step troubleshooting.
+- Corrective actions.
+- Verification procedures.
+- Escalation criteria.
+
+The article will be based on the verified results of NET-002.
+
+<!--
+![ServiceNow DNS troubleshooting knowledge article](images/knowledge/56-dns-knowledge-article.png)
+-->
+
+**Screenshot:** `56-dns-knowledge-article.png`
+
+---
+
+<h3>
+  <img src="https://img.shields.io/badge/STEP_12-UNDERSTAND_SERVICE_LEVEL_AGREEMENTS-0078D4?style=for-the-badge&labelColor=003366" alt="Step 12"/>
+</h3>
+
+### Objective
+
+Understand how Service Level Agreements influence incident handling and support responsibilities.
+
+### Concepts
+
+| Concept | Purpose |
 |---|---|
-| Incidents by Category | Identify common support issues |
-| Incidents by Priority | Understand business impact |
-| Incidents by State | Monitor incident progress |
-| Incidents by Assignment Group | Review workload distribution |
-| Resolved and Escalated Incidents | Review support outcomes |
+| Response Target | Expected time before initial response |
+| Resolution Target | Expected time to restore service |
+| Business Hours | Time periods used for SLA calculations |
+| SLA Breach | Failure to meet an applicable service target |
+| Priority | Helps determine incident handling requirements |
 
-Reports will be filtered to the incidents created for Westeros Enterprises to avoid including unrelated ServiceNow demonstration records.
+Existing ServiceNow SLA records will be reviewed where available.
 
-The final reporting method will depend on the features available in the Personal Developer Instance.
+The project does not require a complete custom SLA implementation.
 
 <!--
-![ServiceNow incident reporting](images/reporting/77-incident-report.png)
+![ServiceNow incident SLA information](images/knowledge/57-incident-sla.png)
 -->
 
-**Screenshot:** `77-incident-report.png`
+**Screenshot:** `57-incident-sla.png`
 
 ---
 
+## Part 8 - Incident Review and Cleanup
+
 <h3>
-  <img src="https://img.shields.io/badge/STEP_19-CREATE_INCIDENT_DASHBOARD-0078D4?style=for-the-badge&labelColor=003366" alt="Step 19"/>
+  <img src="https://img.shields.io/badge/STEP_13-FINAL_INCIDENT_REVIEW-0078D4?style=for-the-badge&labelColor=003366" alt="Step 13"/>
 </h3>
 
 ### Objective
 
-Create a centralized view of the lab's incident management activity.
-
-### Planned Dashboard
-
-- Total lab incidents.
-- Incidents by priority.
-- Incidents by category.
-- Resolved incidents.
-- Escalated incidents.
-- Incident assignment groups.
-
-<!--
-![ServiceNow incident management dashboard](images/reporting/78-incident-dashboard.png)
--->
-
-**Screenshot:** `78-incident-dashboard.png`
-
----
-
-<h3>
-  <img src="https://img.shields.io/badge/STEP_20-FINAL_INCIDENT_REVIEW-0078D4?style=for-the-badge&labelColor=003366" alt="Step 20"/>
-</h3>
-
-### Objective
-
-Review all project incidents and verify that each has been documented, resolved, closed, or escalated appropriately.
+Verify that all incidents have been investigated, documented, resolved, or escalated appropriately.
 
 ### Final Incident Summary
 
-| Scenario | ServiceNow Number | Root Cause | Final Status |
+| Scenario | ServiceNow Number | Confirmed Root Cause | Final State |
 |---|---|---|---|
 | NET-001 | Pending | Pending validation | Planned |
 | NET-002 | Pending | Pending validation | Planned |
@@ -1931,106 +1661,154 @@ Review all project incidents and verify that each has been documented, resolved,
 | NET-008 | Pending | Pending investigation | Planned |
 
 <!--
-![Final ServiceNow incident list](images/reporting/79-final-incident-review.png)
+![Final ServiceNow incident list](images/reporting/58-final-incident-list.png)
 -->
 
-**Screenshot:** `79-final-incident-review.png`
+**Screenshot:** `58-final-incident-list.png`
 
 ---
 
-## Part 8 - Lab Security and Cleanup
-
 <h3>
-  <img src="https://img.shields.io/badge/STEP_21-SECURITY_AND_RESOURCE_CLEANUP-0078D4?style=for-the-badge&labelColor=003366" alt="Step 21"/>
+  <img src="https://img.shields.io/badge/OPTIONAL-INCIDENT_REPORTING_DASHBOARD-0078D4?style=for-the-badge&labelColor=003366" alt="Optional Reporting"/>
 </h3>
 
 ### Objective
 
-Apply responsible security practices and remove unnecessary resources after completing the project.
+Explore ServiceNow reporting capabilities if supported by the Personal Developer Instance.
+
+### Planned Reports
+
+- Incidents by category.
+- Incidents by priority.
+- Incidents by state.
+- Incidents by assignment group.
+- Resolved and escalated incidents.
+
+Reports will be filtered to Westeros Enterprises lab incidents.
+
+<!--
+![ServiceNow incident dashboard](images/reporting/59-incident-dashboard.png)
+-->
+
+**Optional Screenshot:** `59-incident-dashboard.png`
+
+---
+
+<h3>
+  <img src="https://img.shields.io/badge/STEP_14-SECURITY_AND_RESOURCE_CLEANUP-0078D4?style=for-the-badge&labelColor=003366" alt="Step 14"/>
+</h3>
 
 ### Security Practices
 
-- Perform all testing within authorized personal lab environments.
+- Perform testing only in authorized personal lab environments.
 - Use fictional employee accounts.
 - Protect passwords and authentication credentials.
 - Avoid exposing API tokens or access keys.
-- Apply the principle of least privilege.
+- Apply least privilege.
 - Avoid unnecessary administrative access.
 - Never disable an entire firewall to resolve a specific connectivity issue.
 - Maintain a recovery method before modifying network settings.
-- Capture only authorized lab network traffic.
-- Avoid publishing packet captures containing sensitive information.
+- Capture only authorized network traffic.
+- Review screenshots and reports for sensitive information.
 
 ### Cleanup Activities
 
 - Restore modified network settings.
 - Remove temporary firewall rules.
 - Remove unnecessary test applications.
+- Preserve verified project documentation.
 - Deallocate Azure virtual machines when not in use.
-- Review Azure costs and remaining resources.
-- Export or preserve required documentation.
+- Review remaining Azure resources and costs.
 - Delete dedicated lab resources when no longer needed.
 - Release the ServiceNow instance after preserving project evidence.
 
-Azure virtual machine deallocation stops compute charges, but storage, public IP addresses, and other resources may continue to incur costs.
+Azure storage, public IP addresses, and other resources may continue to incur costs after virtual machines are deallocated.
 
 <!--
-![Azure resource cleanup](images/cleanup/80-resource-cleanup.png)
+![Azure resource cleanup](images/cleanup/60-resource-cleanup.png)
 -->
 
-**Screenshot:** `80-resource-cleanup.png`
+**Screenshot:** `60-resource-cleanup.png`
 
 ---
 
-## Essential Networking Commands
+## Networking Reference
 
-### Command Prompt
+<details>
+<summary><strong>OSI and TCP/IP Models</strong></summary>
+
+### OSI Model
+
+| Layer | Name | Troubleshooting Examples |
+|---|---|---|
+| 7 | Application | DNS, HTTP, SMB |
+| 6 | Presentation | Encryption and data formatting |
+| 5 | Session | Communication sessions |
+| 4 | Transport | TCP, UDP and ports |
+| 3 | Network | IP addressing and routing |
+| 2 | Data Link | MAC addresses and Ethernet |
+| 1 | Physical | Cables, signals and physical interfaces |
+
+### TCP/IP Model
+
+| Layer | Examples |
+|---|---|
+| Application | DNS, HTTP, DHCP, SMB |
+| Transport | TCP and UDP |
+| Internet | IP and ICMP |
+| Network Access | Ethernet and Wi-Fi |
+
+These models provide a structured way to understand where network communication problems may occur.
+
+</details>
+
+<details>
+<summary><strong>Essential Command Prompt Commands</strong></summary>
 
 | Command | Purpose |
 |---|---|
-| `hostname` | Display the computer name |
-| `ipconfig` | Display basic IP configuration |
-| `ipconfig /all` | Display detailed network configuration |
-| `ipconfig /release` | Release DHCP-assigned IP configuration |
-| `ipconfig /renew` | Request or renew DHCP configuration |
-| `ipconfig /flushdns` | Clear the local DNS resolver cache |
+| `hostname` | Display computer name |
+| `ipconfig /all` | Display detailed IP configuration |
+| `ipconfig /release` | Release DHCP configuration |
+| `ipconfig /renew` | Renew DHCP configuration |
+| `ipconfig /flushdns` | Clear DNS resolver cache |
 | `ipconfig /displaydns` | Display cached DNS records |
-| `ping 127.0.0.1` | Test local TCP/IP response |
-| `ping 8.8.8.8` | Test external ICMP reachability |
-| `nslookup microsoft.com` | Test DNS resolution |
-| `tracert -d 8.8.8.8` | Trace available routing hops |
-| `route print` | Display the routing table |
+| `ping` | Test ICMP reachability |
+| `nslookup` | Test DNS resolution |
+| `tracert` | Examine routing hops |
+| `route print` | Display routing table |
 | `arp -a` | Display cached IP-to-MAC mappings |
-| `netstat -ano` | Display connections, listening ports and process IDs |
+| `netstat -ano` | Display network connections and process IDs |
 | `net use` | Display network connections |
-| `whoami` | Display the current user |
 | `whoami /groups` | Display security group membership |
 | `gpupdate /force` | Refresh Group Policy |
-| `gpresult /r` | Display applied Group Policy information |
+| `gpresult /r` | Display applied Group Policy |
 | `nltest /dsgetdc:DOMAIN` | Locate a domain controller |
+| `netsh wlan show interfaces` | Inspect wireless connection status |
 
-### PowerShell
+</details>
+
+<details>
+<summary><strong>Essential PowerShell Commands</strong></summary>
 
 | Command | Purpose |
 |---|---|
-| `Get-NetAdapter` | Display network adapter information |
-| `Get-NetIPConfiguration` | Display IP configuration |
-| `Get-NetIPAddress` | Display assigned IP addresses |
-| `Get-DnsClientServerAddress` | Display DNS server configuration |
+| `Get-NetAdapter` | Inspect network adapters |
+| `Get-NetIPConfiguration` | Inspect IP configuration |
+| `Get-NetIPAddress` | Display IP addresses |
+| `Get-DnsClientServerAddress` | Inspect DNS servers |
 | `Resolve-DnsName` | Perform DNS queries |
-| `Get-NetRoute` | Display network routes |
+| `Get-NetRoute` | Inspect network routes |
 | `Test-NetConnection` | Test network and TCP connectivity |
 | `Get-NetTCPConnection` | Display TCP connections |
 | `Get-NetFirewallRule` | Inspect firewall rules |
-| `Test-ComputerSecureChannel` | Test a domain member's secure channel |
-| `Enable-NetAdapter` | Enable a network adapter with authorization |
+| `Test-ComputerSecureChannel` | Test domain secure channel |
 | `Get-Date` | Record diagnostic timestamps |
 
-Commands that modify system settings or interrupt connectivity will only be executed in the appropriate authorized lab environment.
+</details>
 
----
-
-## Common Network Ports
+<details>
+<summary><strong>Common Network Ports</strong></summary>
 
 | Port | Protocol | Service |
 |---|---|---|
@@ -2048,11 +1826,32 @@ Commands that modify system settings or interrupt connectivity will only be exec
 | 3389 | TCP/UDP | Remote Desktop |
 | 8080 | TCP | Example alternative HTTP service |
 
+</details>
+
+<details>
+<summary><strong>Optional VPN Troubleshooting Reference</strong></summary>
+
+A VPN troubleshooting investigation should consider:
+
+- Local internet connectivity.
+- VPN client configuration.
+- User authentication.
+- MFA requirements.
+- VPN server name resolution.
+- Routing configuration.
+- Internal DNS configuration.
+- Access to authorized internal resources.
+
+This section is a conceptual reference unless a separate hands-on VPN exercise is completed.
+
+</details>
+
 ---
 
 ## Incident Documentation Template
 
-The following template will be used to maintain consistent technical documentation.
+<details>
+<summary><strong>View Standard Incident Documentation Template</strong></summary>
 
 ```text
 Incident Number:
@@ -2083,90 +1882,54 @@ Verification Results:
 
 Employee Communication:
 
-Escalation Details, if applicable:
+Escalation Details:
 
 Resolution Notes:
 
 Final Incident State:
 ```
 
+</details>
+
 ---
 
 ## Skills Demonstrated
 
-The following skills are targeted by this project and will be supported by practical evidence as the lab progresses.
+The following skills are targeted by this project and will be supported by verified practical evidence.
 
-### IT Support and ServiceNow
-
-- Incident creation and classification.
-- Ticket assignment and ownership.
-- Impact, urgency, and priority assessment.
-- Incident lifecycle management.
-- Internal work notes.
-- Employee-facing communication.
-- Technical escalation.
-- Incident resolution and verification.
-- Incident reporting and dashboards.
-
-### Networking
-
-- TCP/IP fundamentals.
-- IPv4 addressing and subnet configuration.
-- Network adapter troubleshooting.
-- DNS resolution.
-- DHCP and APIPA.
-- Default gateways and routing.
-- TCP port connectivity.
-- SMB connectivity.
-- Firewall troubleshooting.
-- Network baseline documentation.
-
-### Identity and Access Management
-
-- Active Directory connectivity.
-- Domain controller discovery.
-- Domain DNS configuration.
-- Security group membership.
-- Share and NTFS permissions.
-- Authentication versus authorization.
-- Least privilege.
-
-### Packet Analysis
-
-- Wireshark packet capture.
-- ICMP traffic analysis.
-- DNS query and response analysis.
-- DHCP message analysis.
-- TCP three-way handshake analysis.
-
-### Automation
-
-- PowerShell diagnostic commands.
-- Read-only diagnostic scripting.
-- Automated report generation.
-- Script testing and validation.
+| Skill Area | Competencies |
+|---|---|
+| IT Service Management | ServiceNow, incident lifecycle, ticket prioritization and escalation |
+| Network Troubleshooting | TCP/IP, DNS, DHCP, APIPA, gateways and routing |
+| Windows Support | Network adapters, connectivity diagnostics and Wi-Fi |
+| Cloud Infrastructure | Azure virtual networks and Network Security Groups |
+| Identity Management | Active Directory connectivity and security groups |
+| Access Management | SMB, NTFS permissions and authorization |
+| Network Security | Firewall rules and TCP port investigation |
+| Packet Analysis | Wireshark, ICMP, DNS, DHCP and TCP |
+| Automation | PowerShell diagnostics and report generation |
+| Knowledge Management | Knowledge articles and technical documentation |
+| Professional Support | Employee communication, verification and escalation |
 
 ---
 
 ## Project Completion Checklist
 
-### ServiceNow Configuration
+### ServiceNow
 
-- [x] Provision ServiceNow Personal Developer Instance
-- [ ] Navigate ServiceNow interface
+- [x] Provision Personal Developer Instance
+- [ ] Navigate ServiceNow
 - [ ] Create Westeros Enterprises
-- [ ] Create employee accounts
-- [ ] Create IT support technician account
-- [ ] Configure assignment groups
-- [ ] Configure and verify appropriate roles
-- [ ] Review incident management fields and lifecycle
+- [ ] Create employee and technician accounts
+- [ ] Configure assignment groups and roles
+- [ ] Understand incident fields and lifecycle
 
-### Network Environment
+### Network Infrastructure
 
-- [ ] Configure Azure virtual network
-- [ ] Configure Windows Server and Active Directory
-- [ ] Configure domain-joined Windows workstation
-- [ ] Configure local Windows virtual machine
+- [ ] Configure Azure infrastructure
+- [ ] Configure Active Directory and DNS
+- [ ] Configure domain-joined workstation
+- [ ] Configure local virtual machine
 - [ ] Establish healthy network baseline
 
 ### Incident Scenarios
@@ -2182,52 +1945,110 @@ The following skills are targeted by this project and will be supported by pract
 
 ### Advanced Exercises
 
-- [ ] Install and configure Wireshark
+- [ ] Complete Wi-Fi diagnostics where applicable
+- [ ] Inspect Azure Network Security Groups
 - [ ] Analyze ICMP traffic
 - [ ] Analyze DNS traffic
 - [ ] Analyze DHCP traffic
 - [ ] Analyze TCP handshake
-- [ ] Create PowerShell diagnostics script
-- [ ] Test and validate automation
-- [ ] Generate diagnostic report
+- [ ] Create PowerShell diagnostic script
+- [ ] Test and validate diagnostic automation
 
-### Reporting and Completion
+### Documentation and Completion
 
-- [ ] Create ServiceNow incident reports
-- [ ] Create incident dashboard
+- [ ] Create ServiceNow knowledge article
+- [ ] Review SLA functionality where available
 - [ ] Review final incident states
-- [ ] Verify screenshot documentation
+- [ ] Verify screenshot evidence
+- [ ] Complete individual incident documentation
 - [ ] Complete personal reflection
 - [ ] Perform resource cleanup
+
+### Optional Enhancements
+
+- [ ] Create ServiceNow reporting dashboard
+- [ ] Complete separate hands-on VPN troubleshooting exercise
+
+---
+
+## Repository Structure
+
+```text
+Network-Connectivity-Troubleshooting/
+│
+├── README.md
+│
+├── incidents/
+│   ├── NET-001-Network-Adapter.md
+│   ├── NET-002-DNS.md
+│   ├── NET-003-DHCP.md
+│   ├── NET-004-Default-Gateway.md
+│   ├── NET-005-Active-Directory.md
+│   ├── NET-006-Shared-Folder.md
+│   ├── NET-007-Firewall.md
+│   └── NET-008-Escalation.md
+│
+├── documentation/
+│   ├── ServiceNow-Configuration.md
+│   ├── Network-Baseline.md
+│   └── Wireshark-Analysis.md
+│
+├── scripts/
+│   └── Network-Diagnostics.ps1
+│
+└── images/
+    ├── logos/
+    ├── servicenow/
+    ├── azure/
+    ├── local-vm/
+    ├── baseline/
+    ├── net-001/
+    ├── net-002/
+    ├── net-003/
+    ├── net-004/
+    ├── net-005/
+    ├── net-006/
+    ├── net-007/
+    ├── net-008/
+    ├── wireshark/
+    ├── powershell/
+    ├── knowledge/
+    ├── reporting/
+    └── cleanup/
+```
+
+The repository structure represents the planned final organization. Supporting files will be created as exercises are completed.
 
 ---
 
 ## What I Learned
 
-This section will be updated throughout the project with actual technical findings, troubleshooting challenges, mistakes, and lessons learned.
+This section will be updated throughout the project with actual technical findings and lessons learned.
 
-Topics for reflection include:
+Areas of focus include:
 
-- How to distinguish network connectivity problems from DNS failures.
-- Why establishing a healthy baseline improves troubleshooting.
-- How DHCP and default gateways affect connectivity.
-- Why Active Directory depends on properly configured DNS.
-- How to differentiate network failures from access permission issues.
-- How packet captures support technical investigations.
-- When an incident should be escalated rather than independently resolved.
-- How ServiceNow supports enterprise incident management.
+- Distinguishing connectivity failures from DNS failures.
+- Using a healthy network baseline to identify configuration changes.
+- Understanding DHCP, APIPA and default gateways.
+- Recognizing the relationship between Active Directory and DNS.
+- Differentiating network connectivity from access permissions.
+- Understanding Windows Firewall and Azure NSGs.
+- Using packet captures to investigate network communication.
+- Recognizing when an incident requires escalation.
+- Creating reusable technical documentation.
+- Using PowerShell to improve troubleshooting efficiency.
 
 ---
 
 ## Personal Reflection
 
-I chose this project because network connectivity is one of the fundamental responsibilities of an IT support technician. I wanted to move beyond learning individual commands and understand how they are used together when troubleshooting real problems.
+I chose this project because network connectivity is one of the fundamental responsibilities of an IT support technician. I wanted to move beyond memorizing networking commands and understand how they work together when investigating technical problems.
 
-My previous projects introduced me to ticketing systems, Active Directory, Azure, and Microsoft Entra ID. This project brings those skills together while introducing ServiceNow, packet analysis, and PowerShell automation.
+My previous projects introduced me to ticketing systems, Active Directory, Azure, and Microsoft Entra ID. This project brings those skills together while introducing ServiceNow, Wireshark, and PowerShell automation.
 
-My goal is to become more comfortable investigating unfamiliar technical problems, communicating with employees, and documenting solutions in a way that another technician can understand and follow.
+My goal is to become more comfortable investigating unfamiliar problems, communicating with employees, and documenting solutions in a way that another technician can understand and follow.
 
-I will update this reflection after completing the practical exercises to describe what challenged me, what I learned, and where I improved.
+This reflection will be updated after completing the practical exercises.
 
 ---
 
@@ -2282,8 +2103,8 @@ I will update this reflection after completing the practical exercises to descri
 | ServiceNow Documentation | [ServiceNow Documentation](https://www.servicenow.com/docs/) |
 | Microsoft Azure | [Azure Documentation](https://learn.microsoft.com/en-us/azure/) |
 | Windows Server | [Windows Server Documentation](https://learn.microsoft.com/en-us/windows-server/) |
-| Microsoft PowerShell | [PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/) |
-| Windows Networking Commands | [Windows Commands](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands) |
+| PowerShell | [PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/) |
+| Windows Commands | [Microsoft Windows Commands](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands) |
 | Wireshark | [Wireshark Official Website](https://www.wireshark.org/) |
 | Wireshark User Guide | [Wireshark Documentation](https://www.wireshark.org/docs/wsug_html_chunked/) |
 
@@ -2295,7 +2116,7 @@ I will update this reflection after completing the practical exercises to descri
 
 **IT Support | Help Desk | Active Directory | Microsoft Entra ID | Azure | DNS & Networking**
 
-I am an aspiring IT support professional developing practical experience in enterprise IT infrastructure, identity management, network troubleshooting, and technical support through hands-on projects.
+I am an aspiring IT support professional developing practical experience in enterprise infrastructure, identity management, network troubleshooting, and technical support through hands-on projects.
 
 <p align="left">
   <a href="https://github.com/DavidDanielz">
